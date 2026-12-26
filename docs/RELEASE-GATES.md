@@ -8,7 +8,7 @@ This project has one intended base architecture, not two sequential purchases. A
 | Firmware native tests | C++ safety and pin assignment regressions, local HTTP simulator and browser checks | PASS: native, HTTP and actual portrait/landscape browser tests |
 | ESP32-S3 build | Pinned target compile; recorded toolchain/framework versions and binary hash | BLOCKED: official PlatformIO dependency download timeout |
 | Component exactness | Exact seller SKU, board schematic, motor rated/loaded current, servo horn, camera and connector dimensions | HOLD |
-| Mechanical fit | Verified placement and orientation for all parts, mounting and drivetrain mesh, cable clearance, steering sweep | PARTIAL: M shell and cradle, three-electronics joint fit; servo, battery, pin retention and actual assembly HOLD |
+| Mechanical fit | Verified placement and orientation for all parts, mounting and drivetrain mesh, cable clearance, steering sweep | PARTIAL: strengthened V3 actual exported cradle, four pins and strap loop static checks; battery and original-steering input pose candidates; seven groups and 21 pairwise static crossings clear; actual mounts, protection, full sweep and simultaneous harness HOLD |
 | Physical commissioning | Supply rails, ADC, cutoff, driver fault, safe reversal, stopped/timeout behavior, temperature, actual FPV | HOLD |
 | Arm expansion | Reach, loop safety, mount stability, actual payload, independent supply and arm firmware | Optional / HOLD |
 

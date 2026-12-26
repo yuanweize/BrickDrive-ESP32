@@ -1,0 +1,696 @@
+{
+  "scope": "810 stock mesh reference minus NOS decor IDs 565\u2013577 only; 0.02 mm surface BVH epsilon; no anchor or physical retention proof",
+  "stock_meshes": 797,
+  "results": [
+    {
+      "module": "camera",
+      "trials": 10,
+      "clear_surface_count": 10,
+      "clear_candidates": [
+        {
+          "side": -1,
+          "local_x_mm": -18.2,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -22.2,
+            -16.5,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": -9.1,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -13.1,
+            -16.5,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 0.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -4.0,
+            -16.5,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 9.1,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            5.1,
+            -16.5,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 18.2,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            14.2,
+            -16.5,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": -18.2,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -14.2,
+            16.5,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": -9.1,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -5.1,
+            16.5,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 0.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            4.0,
+            16.5,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 9.1,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            13.1,
+            16.5,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 18.2,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            22.2,
+            16.5,
+            -2
+          ]
+        }
+      ],
+      "all_trials": [
+        {
+          "side": -1,
+          "local_x_mm": -18.2,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -22.2,
+            -16.5,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": -9.1,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -13.1,
+            -16.5,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 0.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -4.0,
+            -16.5,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 9.1,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            5.1,
+            -16.5,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 18.2,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            14.2,
+            -16.5,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": -18.2,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -14.2,
+            16.5,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": -9.1,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -5.1,
+            16.5,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 0.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            4.0,
+            16.5,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 9.1,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            13.1,
+            16.5,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 18.2,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            22.2,
+            16.5,
+            -2
+          ]
+        }
+      ],
+      "status": "SURFACE_CLEAR_ONLY \u2014 anchor still HOLD"
+    },
+    {
+      "module": "driver",
+      "trials": 10,
+      "clear_surface_count": 10,
+      "clear_candidates": [
+        {
+          "side": -1,
+          "local_x_mm": -3.423,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -7.423,
+            -11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": -1.712,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -5.7115,
+            -11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 0.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -4.0,
+            -11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 1.712,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -2.2885,
+            -11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 3.423,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -0.577,
+            -11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": -3.423,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            0.577,
+            11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": -1.712,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            2.2885,
+            11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 0.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            4.0,
+            11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 1.712,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            5.7115,
+            11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 3.423,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            7.423,
+            11.120000000000001,
+            -2
+          ]
+        }
+      ],
+      "all_trials": [
+        {
+          "side": -1,
+          "local_x_mm": -3.423,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -7.423,
+            -11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": -1.712,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -5.7115,
+            -11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 0.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -4.0,
+            -11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 1.712,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -2.2885,
+            -11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 3.423,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -0.577,
+            -11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": -3.423,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            0.577,
+            11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": -1.712,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            2.2885,
+            11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 0.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            4.0,
+            11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 1.712,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            5.7115,
+            11.120000000000001,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 3.423,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            7.423,
+            11.120000000000001,
+            -2
+          ]
+        }
+      ],
+      "status": "SURFACE_CLEAR_ONLY \u2014 anchor still HOLD"
+    },
+    {
+      "module": "regulator",
+      "trials": 10,
+      "clear_surface_count": 10,
+      "clear_candidates": [
+        {
+          "side": -1,
+          "local_x_mm": -7.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -11.0,
+            -13.0,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": -3.5,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -7.5,
+            -13.0,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 0.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -4.0,
+            -13.0,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 3.5,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -0.5,
+            -13.0,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 7.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            3.0,
+            -13.0,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": -7.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -3.0,
+            13.0,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": -3.5,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            0.5,
+            13.0,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 0.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            4.0,
+            13.0,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 3.5,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            7.5,
+            13.0,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 7.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            11.0,
+            13.0,
+            -2
+          ]
+        }
+      ],
+      "all_trials": [
+        {
+          "side": -1,
+          "local_x_mm": -7.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -11.0,
+            -13.0,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": -3.5,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -7.5,
+            -13.0,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 0.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -4.0,
+            -13.0,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 3.5,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -0.5,
+            -13.0,
+            -2
+          ]
+        },
+        {
+          "side": -1,
+          "local_x_mm": 7.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            3.0,
+            -13.0,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": -7.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            -3.0,
+            13.0,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": -3.5,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            0.5,
+            13.0,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 0.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            4.0,
+            13.0,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 3.5,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            7.5,
+            13.0,
+            -2
+          ]
+        },
+        {
+          "side": 1,
+          "local_x_mm": 7.0,
+          "triangle_crossings": 0,
+          "blockers": {},
+          "transform_mm": [
+            11.0,
+            13.0,
+            -2
+          ]
+        }
+      ],
+      "status": "SURFACE_CLEAR_ONLY \u2014 anchor still HOLD"
+    }
+  ]
+}

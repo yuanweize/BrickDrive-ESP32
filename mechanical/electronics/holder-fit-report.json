@@ -1,0 +1,73 @@
+{
+  "scope": "Static stock BVH crossing with private reference model only; source geometry not distributed",
+  "stock_objects": 810,
+  "stock_triangles": 1728266,
+  "results": [
+    {
+      "variant": "full-saddle",
+      "holder": "camera",
+      "stock_triangle_crossings": 1064,
+      "stock_blockers": {
+        "0768 11947.dat": 209,
+        "0767 11946.dat": 209,
+        "0774 4477.dat": 84,
+        "0772 89678.dat": 60,
+        "0771 89678.dat": 54,
+        "0769 89678.dat": 52,
+        "0770 89678.dat": 48,
+        "0773 3024.dat": 48,
+        "0765 89679.dat": 48,
+        "0766 89679.dat": 46,
+        "0763 6632.dat": 46,
+        "0764 6632.dat": 46,
+        "0797 32013.dat": 37,
+        "0796 32013.dat": 31,
+        "0792 59443.dat": 23,
+        "0793 59443.dat": 23
+      },
+      "status": "REJECT",
+      "board_support_center_mm": [
+        -28.325,
+        0,
+        75
+      ],
+      "reference_note": "No anchor retention, moving sweep, containment or physical verification"
+    },
+    {
+      "variant": "full-saddle",
+      "holder": "driver",
+      "stock_triangle_crossings": 133,
+      "stock_blockers": {
+        "0563 2819.dat": 107,
+        "0553 24116.dat": 14,
+        "0550 24116.dat": 12
+      },
+      "status": "REJECT",
+      "board_support_center_mm": [
+        10,
+        1,
+        59.538
+      ],
+      "reference_note": "No anchor retention, moving sweep, containment or physical verification"
+    },
+    {
+      "variant": "full-saddle",
+      "holder": "regulator",
+      "stock_triangle_crossings": 471,
+      "stock_blockers": {
+        "0570 4599b.dat": 133,
+        "0571 4599b.dat": 127,
+        "0568 87087.dat": 92,
+        "0567 87087.dat": 88,
+        "0569 85984.dat": 31
+      },
+      "status": "REJECT",
+      "board_support_center_mm": [
+        60,
+        1,
+        55.3
+      ],
+      "reference_note": "No anchor retention, moving sweep, containment or physical verification"
+    }
+  ]
+}

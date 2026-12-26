@@ -1,0 +1,72 @@
+{
+  "scope": "Nominal route, no retained-stock mesh clearance verification; actual pad coordinates unknown; battery/servo envelopes shown; terminal locations and route fit provisional",
+  "units": "mm",
+  "nonendpoint_proxy_route_intersections": 0,
+  "clearance_test": "101 samples per route segment, radius included, other component proxies only; not retained stock",
+  "rows": [
+    {
+      "harness": "H2 motor paired 20AWG",
+      "nominal_route_mm": 109.0,
+      "planning_cut_mm_per_conductor": 160,
+      "conductors": 2,
+      "awg": "20",
+      "status": "Provisional; verify with string on real chassis"
+    },
+    {
+      "harness": "H3 driver logic bundle",
+      "nominal_route_mm": 59.0,
+      "planning_cut_mm_per_conductor": 110,
+      "conductors": 6,
+      "awg": "26",
+      "status": "Provisional; verify with string on real chassis"
+    },
+    {
+      "harness": "H5 UBEC to MCU 5V",
+      "nominal_route_mm": 107.4,
+      "planning_cut_mm_per_conductor": 160,
+      "conductors": 2,
+      "awg": "22",
+      "status": "Provisional; verify with string on real chassis"
+    },
+    {
+      "harness": "H1A pack feed to tentative protection junction",
+      "nominal_route_mm": 45.3,
+      "planning_cut_mm_per_conductor": 100,
+      "conductors": 2,
+      "awg": "20",
+      "status": "Provisional; verify with string on real chassis"
+    },
+    {
+      "harness": "H1B distribution to driver power",
+      "nominal_route_mm": 109.8,
+      "planning_cut_mm_per_conductor": 160,
+      "conductors": 2,
+      "awg": "20",
+      "status": "Provisional; verify with string on real chassis"
+    },
+    {
+      "harness": "H1C distribution to UBEC input",
+      "nominal_route_mm": 25.0,
+      "planning_cut_mm_per_conductor": 80,
+      "conductors": 2,
+      "awg": "20",
+      "status": "Provisional; verify with string on real chassis"
+    },
+    {
+      "harness": "H4 servo 5V/GND and signal bundle planning",
+      "nominal_route_mm": 72.9,
+      "planning_cut_mm_per_conductor": 130,
+      "conductors": 3,
+      "awg": "22",
+      "status": "Provisional; verify with string on real chassis"
+    },
+    {
+      "harness": "H6 pack ADC sense pair to MCU",
+      "nominal_route_mm": 129.6,
+      "planning_cut_mm_per_conductor": 180,
+      "conductors": 2,
+      "awg": "26",
+      "status": "Provisional; verify with string on real chassis"
+    }
+  ]
+}

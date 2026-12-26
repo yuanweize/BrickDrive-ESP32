@@ -1,0 +1,9 @@
+harness,nominal_route_mm,planning_cut_mm_per_conductor,conductors,awg,status
+H2 motor paired 20AWG,109.0,160,2,20,Provisional; verify with string on real chassis
+H3 driver logic bundle,59.0,110,6,26,Provisional; verify with string on real chassis
+H5 UBEC to MCU 5V,107.4,160,2,22,Provisional; verify with string on real chassis
+H1A pack feed to tentative protection junction,45.3,100,2,20,Provisional; verify with string on real chassis
+H1B distribution to driver power,109.8,160,2,20,Provisional; verify with string on real chassis
+H1C distribution to UBEC input,25.0,80,2,20,Provisional; verify with string on real chassis
+H4 servo 5V/GND and signal bundle planning,72.9,130,3,22,Provisional; verify with string on real chassis
+H6 pack ADC sense pair to MCU,129.6,180,2,26,Provisional; verify with string on real chassis

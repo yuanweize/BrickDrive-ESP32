@@ -1,0 +1,349 @@
+{
+  "scope": "Exploratory candidate routes; no actual endpoint/cable retention/stock solid or dynamic check; individual routes not mutually verified",
+  "stock_parts": 777,
+  "results": [
+    {
+      "name": "motor_to_driver",
+      "requested_nominal_exits_mm": [
+        [
+          -65,
+          -14,
+          22
+        ],
+        [
+          6,
+          -10,
+          59
+        ]
+      ],
+      "wire_bundle_radius_mm": 1.8,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "SAMPLED_CLEAR_CENTERLINE",
+      "shifted_grid_exits_mm": [
+        [
+          -64.0,
+          -16.0,
+          25.0
+        ],
+        [
+          5.0,
+          -10.0,
+          58.0
+        ]
+      ],
+      "nominal_exit_displacement_mm": [
+        3.7416573867739413,
+        1.4142135623730951
+      ],
+      "path_mm": [
+        [
+          -64.0,
+          -16.0,
+          25.0
+        ],
+        [
+          -19.0,
+          -7.0,
+          46.0
+        ],
+        [
+          -13.0,
+          -7.0,
+          46.0
+        ],
+        [
+          5.0,
+          -10.0,
+          58.0
+        ]
+      ],
+      "length_mm": 78.3,
+      "exit_connection_clear": [
+        false,
+        true
+      ]
+    },
+    {
+      "name": "logic",
+      "requested_nominal_exits_mm": [
+        [
+          -23,
+          -21,
+          75
+        ],
+        [
+          14,
+          -10,
+          59
+        ]
+      ],
+      "wire_bundle_radius_mm": 2.2,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "SAMPLED_CLEAR_CENTERLINE",
+      "shifted_grid_exits_mm": [
+        [
+          -22.0,
+          -22.0,
+          76.0
+        ],
+        [
+          14.0,
+          -10.0,
+          58.0
+        ]
+      ],
+      "nominal_exit_displacement_mm": [
+        1.7320508075688772,
+        1.0
+      ],
+      "path_mm": [
+        [
+          -22.0,
+          -22.0,
+          76.0
+        ],
+        [
+          -13.0,
+          -16.0,
+          67.0
+        ],
+        [
+          14.0,
+          -10.0,
+          58.0
+        ]
+      ],
+      "length_mm": 43.2,
+      "exit_connection_clear": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "5v",
+      "requested_nominal_exits_mm": [
+        [
+          70,
+          11,
+          65
+        ],
+        [
+          -23,
+          23,
+          75
+        ]
+      ],
+      "wire_bundle_radius_mm": 1.5,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "SAMPLED_CLEAR_CENTERLINE",
+      "shifted_grid_exits_mm": [
+        [
+          71.0,
+          11.0,
+          64.0
+        ],
+        [
+          -22.0,
+          23.0,
+          76.0
+        ]
+      ],
+      "nominal_exit_displacement_mm": [
+        1.4142135623730951,
+        1.4142135623730951
+      ],
+      "path_mm": [
+        [
+          71.0,
+          11.0,
+          64.0
+        ],
+        [
+          -13.0,
+          14.0,
+          67.0
+        ],
+        [
+          -22.0,
+          23.0,
+          76.0
+        ]
+      ],
+      "length_mm": 99.7,
+      "exit_connection_clear": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "common_ground",
+      "requested_nominal_exits_mm": [
+        [
+          10,
+          12,
+          59
+        ],
+        [
+          70,
+          11,
+          65
+        ]
+      ],
+      "wire_bundle_radius_mm": 1.2,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "SAMPLED_CLEAR_CENTERLINE",
+      "shifted_grid_exits_mm": [
+        [
+          11.0,
+          11.0,
+          58.0
+        ],
+        [
+          71.0,
+          11.0,
+          64.0
+        ]
+      ],
+      "nominal_exit_displacement_mm": [
+        1.7320508075688772,
+        1.4142135623730951
+      ],
+      "path_mm": [
+        [
+          11.0,
+          11.0,
+          58.0
+        ],
+        [
+          71.0,
+          11.0,
+          64.0
+        ]
+      ],
+      "length_mm": 60.3,
+      "exit_connection_clear": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "battery_to_distribution",
+      "requested_nominal_exits_mm": [
+        [
+          119,
+          0,
+          49
+        ],
+        [
+          90,
+          13,
+          65
+        ]
+      ],
+      "wire_bundle_radius_mm": 1.8,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "SAMPLED_CLEAR_CENTERLINE",
+      "shifted_grid_exits_mm": [
+        [
+          119.0,
+          -1.0,
+          49.0
+        ],
+        [
+          89.0,
+          14.0,
+          64.0
+        ]
+      ],
+      "nominal_exit_displacement_mm": [
+        1.0,
+        1.7320508075688772
+      ],
+      "path_mm": [
+        [
+          119.0,
+          -1.0,
+          49.0
+        ],
+        [
+          89.0,
+          14.0,
+          64.0
+        ]
+      ],
+      "length_mm": 36.7,
+      "exit_connection_clear": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "servo_signal",
+      "requested_nominal_exits_mm": [
+        [
+          39.065,
+          7,
+          92
+        ],
+        [
+          -23,
+          10,
+          75
+        ]
+      ],
+      "wire_bundle_radius_mm": 1.2,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "SAMPLED_CLEAR_CENTERLINE",
+      "shifted_grid_exits_mm": [
+        [
+          38.0,
+          8.0,
+          91.0
+        ],
+        [
+          -22.0,
+          11.0,
+          76.0
+        ]
+      ],
+      "nominal_exit_displacement_mm": [
+        1.7703742542185805,
+        1.7320508075688772
+      ],
+      "path_mm": [
+        [
+          38.0,
+          8.0,
+          91.0
+        ],
+        [
+          -19.0,
+          8.0,
+          79.0
+        ],
+        [
+          -22.0,
+          11.0,
+          76.0
+        ]
+      ],
+      "length_mm": 63.4,
+      "exit_connection_clear": [
+        true,
+        true
+      ]
+    }
+  ],
+  "mutual_route_screen": {
+    "motor_and_logic_min_sampled_distance_mm": 3.35,
+    "sum_bundle_radii_mm": 4.0,
+    "status": "HOLD breakout area needs rerouting",
+    "5V_and_common_ground": "shared nominal start, connector/branch arrangement needs detailed design"
+  }
+}

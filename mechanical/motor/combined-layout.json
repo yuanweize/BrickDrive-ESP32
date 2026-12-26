@@ -1,0 +1,224 @@
+{
+  "stock_crossings": {
+    "camera": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          -39.875,
+          -32.4,
+          62.0
+        ],
+        [
+          -24.125,
+          32.4,
+          88.0
+        ]
+      ]
+    },
+    "servo": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          5.065,
+          -5.75,
+          84.0
+        ],
+        [
+          51.065,
+          5.75,
+          112.0
+        ]
+      ]
+    },
+    "regulator": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          54.0,
+          -8.5,
+          61.3
+        ],
+        [
+          86.0,
+          10.5,
+          68.7
+        ]
+      ]
+    },
+    "driver": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          2.38,
+          -7.89,
+          55.646
+        ],
+        [
+          17.62,
+          9.89,
+          62.354
+        ]
+      ]
+    },
+    "battery": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          47.5,
+          -15.0,
+          43.0
+        ],
+        [
+          120.5,
+          15.0,
+          55.0
+        ]
+      ]
+    },
+    "motor": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          -86.935,
+          -11.6,
+          10.199
+        ],
+        [
+          -38.935,
+          12.0,
+          33.399
+        ]
+      ]
+    },
+    "cradle": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          -92.935,
+          -28.2,
+          7.5
+        ],
+        [
+          -38.435,
+          19.5,
+          21.9
+        ]
+      ]
+    }
+  },
+  "joint_pair_crossings": {
+    "camera__servo": {
+      "pairs": 0,
+      "parts": []
+    },
+    "camera__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "camera__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "camera__battery": {
+      "pairs": 0,
+      "parts": []
+    },
+    "camera__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "camera__cradle": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__battery": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__cradle": {
+      "pairs": 0,
+      "parts": []
+    },
+    "regulator__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "regulator__battery": {
+      "pairs": 0,
+      "parts": []
+    },
+    "regulator__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "regulator__cradle": {
+      "pairs": 0,
+      "parts": []
+    },
+    "driver__battery": {
+      "pairs": 0,
+      "parts": []
+    },
+    "driver__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "driver__cradle": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery__cradle": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor__cradle": {
+      "pairs": 0,
+      "parts": []
+    }
+  },
+  "short_axle": {
+    "pairs": 144,
+    "parts": [
+      "0107 59443.dat",
+      "0282 32184.dat"
+    ]
+  },
+  "note": "Static component placement study; actual EMAX horn adapter, servo anchor, battery mount, wiring, exact vendor variants, movement and physical tests unresolved. Render omits original cosmetic parts only, and hides hood/roof panels for view. Battery connector is authored approximate geometry."
+}

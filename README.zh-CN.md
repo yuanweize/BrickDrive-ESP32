@@ -8,6 +8,26 @@
 
 **原车型参考：** [42204 Studio 完整模型下载](https://mocs.app/set/42204-fast-and-furious-toyota-supra-mk4) · [在线交互式三维装配](https://brickreseller.com/sets/42204/3d)。车型几何为独立第三方资料，不包含在本仓库 MIT 授权中。
 
+## 动力装配、爆炸图与模块化线束
+
+![V3 加强型支架与真实 LDraw M 马达参考模型](docs/media/README-v3-motor-mount.webp)
+
+![V3 支架爆炸分解](docs/media/README-v3-motor-exploded.webp)
+
+图中使用实际 LDraw 58120 马达参考几何，原创 V3 支架已经过导出网格复核。CaDA 候选实物尺寸仍须确认。[可打印 V3 CAD/STL、分析记录和孔位](mechanical/motor/README.md) · [模型来源署名](docs/media/LDRAW-58120-ATTRIBUTION.md)。
+
+![模块化接线与插头装配示意](docs/media/README-bench-harness.webp)
+
+![Original dimensioned printable electronics fit coupons](docs/media/README-electronics-fit-coupons.webp)
+
+[接线、接头与焊接](hardware/HARNESS.md) · [支架及3D线束](mechanical/electronics/README.md) · [打印校准](mechanical/print/README.md) · [完整装配核对](docs/BUILD-MATRIX.zh-CN.md)。以上是工程模型与接线示意，不是完成实物后的照片。
+
+## 原车后驱与转向保留
+
+![基于测量数据的传动与转向示意图](media/driveline-map.svg)
+
+保留原车后桥差速器、纵向传动和前轮转向机构，通过可拆式适配器驱动原转向输入。此图是功能示意，不是全套组件同时装配验收。
+
 ## 唯一选定方案
 
 | 功能 | 设计 |
@@ -19,7 +39,7 @@
 | 供电 | 2S 保护电池、保险丝、总开关、5V 3A UBEC |
 | 手机 | 直连私有 Wi-Fi，双语触屏控制，无云服务 |
 | 安全 | 手动解锁、松手停止、拒绝旧指令、200ms 失联保护目标 |
-| 成本 | 预计 **¥196–360**，含电池、充电器、摄像头（不含运费、工具） |
+| 成本 | 早期预算 **¥196–360**；新增保护及实际接头价格待核算 |
 
 ![电控架构](media/control-architecture.svg)
 
@@ -49,7 +69,7 @@ pio run -d firmware
 - [束带托架](mechanical/cad/strap-tray-mm.stl)、[舵机试装板](mechanical/cad/servo-fit-coupon-mm.stl)、[参数化生成器](mechanical/cad/generate.py)
 - [机械装配与支架](mechanical/docs/MECHANICAL.zh-CN.md)、[淘宝采购参考](hardware/BOM.zh-CN.md)、[源码及协议](docs/SOFTWARE.md)
 
-本仓库内原创三维文件只是电控组件布局研究，不是 42204 原车。已导入 810 个零件，数字模型轴距 160 mm。真实网格检测显示原车不支持大 Buggy 直接装入；更紧凑的 M Pro 前置方案已找到零表面相交候选，支架、实际电机及同时装配仍待核验。详细几何请使用上述 Studio 模型，参见[模型来源与采购复核](docs/MODEL-REFERENCE.md)。原七件 Buggy 清单已不作为采购依据；当前根据实际轴长与支架确认通用零件。独立三线舵机仍需测量连杆与支架。保留原始零件，尽量不剪、不钻、不胶粘。
+本仓库内原创三维文件只是电控组件布局研究，不是 42204 原车。已导入 810 个零件，数字模型轴距 160 mm。真实网格检测显示原车不支持大 Buggy 直接装入；更紧凑的 M Pro 前置方案已找到零表面相交候选，V3导出支架、四孔销及两条绑带均通过静态检查，舵机固定、电池保护、真实线束及实物装配继续待核验。详细几何请使用上述 Studio 模型，参见[模型来源与采购复核](docs/MODEL-REFERENCE.md)。原七件 Buggy 清单已不作为采购依据；当前根据实际轴长与支架确认通用零件。独立三线舵机仍需测量连杆与支架。保留原始零件，尽量不剪、不钻、不胶粘。
 
 ## 验证
 
@@ -59,6 +79,6 @@ pio run -d firmware
 
 ## 许可
 
-原创代码、模型和文档采用 [MIT](LICENSE)。独立个人工程，与 LEGO/Toyota/BricksRC/BuWizz 及相关厂家无关联。第三方工具维持各自许可证，公开参考已注明出处，不转载原厂 CAD 或付费说明。
+独立原创代码、模型和文档采用 [MIT](LICENSE)；LDraw参考渲染及第三方权利另行注明。独立个人工程，与 LEGO/Toyota/BricksRC/BuWizz 及相关厂家无关联。第三方工具维持各自许可证，公开参考已注明出处，不转载原厂 CAD 或付费说明。
 
-Mechanical trial / 机械试装：[M马达可拆支架试装模型（Blender）](mechanical/motor/original-M-trial-cradle.blend)；not a verified final mounting part / 不是已验收固定件。
+当前可打印动力支架：[V3 CAD/STL](mechanical/motor/README.md)。

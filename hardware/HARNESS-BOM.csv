@@ -1,0 +1,19 @@
+id,qty,description,sourcing_search,acceptance
+J1,1,Factory-compatible XT30 mating pigtail,AMASS XT30 带线 20AWG,Recessed live-side contacts and real polarity; never cut factory battery lead
+J2,1 pair,Micro-Fit 3.0 2-circuit wire-to-wire 43025-0200/43020-0200 plus matched precrimp leads,Molex 43025 43020 2P 20AWG 预压线,Confirm mating housing and contact rating; unique relative to J1
+J3,1 set,JST XH 6P 2.5 mm connector header and pre-crimped leads,JST XH 2.5 6P 公母端子 带线,Wire-to-board header mounted on insulated adapter; keyed
+J4,1,Short 22 AWG servo extension if required,舵机 延长线 22AWG JR 3P,Only if original cable insufficient; verify supply signal order
+J5,1 pair,Micro-Fit 3.0 3-circuit wire-to-wire service disconnect,Micro Fit 3.0 3P 带线,Never mate with J2; GND +5V NC; separate UBEC from ESP for USB
+P1,1,Independent 2S per-cell cutoff with separate main path and balance sense,2S 锂电 单节监测 低压切断 保护,HOLD no verified matching compact solution; never route motor current through balance leads
+F1,1,Inline fuse holder and low-value assortment (3A candidate),迷你保险丝座 3A 5A 低压直流,Final value HOLD until measured peak and normal currents; fuse near pack
+SW1,1,Keyed or guarded small DC master switch,12V DC 5A 电源开关,Actual DC rating at least actual fused load; accessible
+R1 R2,1 each,100k and 33k 1% ADC divider,100K 33K 1% 电阻,Calibrate actual values
+R3 R4,2,10k 1% pull resistors,10K 1% 电阻,On SLEEP to ground and open-drain FAULT to 3.3V
+C1,1,100nF ceramic X7R >=16V,104 X7R 25V 电容,At pack ADC node
+C2,1,220-470uF 16V low ESR electrolytic,470uF 16V 低ESR 电解电容,At DRV VIN/GND; polarity and transients verified
+C3,1,220uF 10V low ESR candidate,220uF 10V 低ESR 电解电容,UBEC output stability per exact vendor
+W1,1m each color,20 AWG stranded copper power and motor wire,20AWG 多股 铜线 硅胶 线,Insulation OD fits contact; defer trimming
+W2,1m each color,22 AWG stranded logic-power and servo extension wire,22AWG 多股 铜线,Current and terminal rating verified
+W3,6 x 0.5m,26 AWG multicolor stranded control wires,26AWG 多股 铜线 6色,No loose Dupont for permanent installation
+S1,1 kit,Heat shrink and braided sleeve and labels and rounded reusable straps,热缩管 编织套管 扎带 标签,Strain relief at mounts not wires
+USB,1,Data capable USB cable matching exact board UART connector,USB Type C 数据线 短 细头,Actual board connector/plug dimensions and access checked; not charging

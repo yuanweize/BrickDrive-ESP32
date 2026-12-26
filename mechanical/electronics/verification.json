@@ -1,0 +1,71 @@
+{
+  "camera-fit-coupon-mm.stl": {
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "dimensions_mm": [
+      83.4000015258789,
+      39.0,
+      9.0
+    ],
+    "volume_mm3": 8745.167104233953
+  },
+  "driver-fit-coupon-mm.stl": {
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "dimensions_mm": [
+      36.37999725341797,
+      28.240001678466797,
+      7.0
+    ],
+    "volume_mm3": 2725.8077930591
+  },
+  "edge-clip-fit-coupon-mm.stl": {
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "dimensions_mm": [
+      8.0,
+      5.199999809265137,
+      3.799999952316284
+    ],
+    "volume_mm3": 76.71998522758484
+  },
+  "regulator-fit-coupon-mm.stl": {
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "dimensions_mm": [
+      50.599998474121094,
+      32.0,
+      7.0
+    ],
+    "volume_mm3": 4230.687217302235
+  },
+  "wire_clip-fit-coupon-mm.stl": {
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "dimensions_mm": [
+      16.0,
+      14.0,
+      10.800000190734863
+    ],
+    "volume_mm3": 567.6960944287094
+  },
+  "harness-concept.glb": {
+    "bounds_m": [
+      [
+        -0.08693499863147736,
+        -0.052000001072883606,
+        0.004500000271946192
+      ],
+      [
+        0.12377410382032394,
+        0.052000001072883606,
+        0.10600000619888306
+      ]
+    ],
+    "dimensions_m": [
+      0.2107091024518013,
+      0.10400000214576721,
+      0.10150000592693686
+    ]
+  }
+}

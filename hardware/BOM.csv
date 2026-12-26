@@ -4,7 +4,7 @@ M2,1,EMAX ES08MD II metal gear digital servo,EMAX ES08MD II 金属齿 数码舵�
 U1,1,Freenove ESP32-S3 WROOM camera N8R8 or N16R8 OV2640,ESP32-S3 WROOM N8R8 N16R8 OV2640 Freenove 摄像头开发板,25,45,Exact Freenove pinout and PSRAM with camera connector and OV2640,https://docs.freenove.com/projects/fnk0082/en/latest/fnk0082/codes/C/Preface.html#cam-pin
 U2,1,DRV8874 PH EN current regulated driver module,DRV8874 6A 电机驱动模块 PH EN SLEEP FAULT VREF IPROPI,20,45,6A peak only; documented thermal capacity and accessible mode current regulation sleep fault,https://www.ti.com/product/DRV8874
 U3,1,5V 3A UBEC regulator,2S 7.4V UBEC 5V 3A 舵机 稳压模块,10,20,Verify transient output and input range down to 6.6V; no USB backfeed,
-BAT,1,Factory protected 2S compact pack (capacity pending fit),2S 7.4V 600mAh 850mAh 1000mAh 锂电 成品保护 平衡接口,40,65,HOLD: no tested compact battery pose cleared retained chassis; document per-cell protection and actual discharge rating,
+BAT,1,Gens ace GEA4502S60XT3 450mAh 2S compact pack reference; protection HOLD,Gens ace 格氏 GEA4502S60XT3 450mAh 2S XT30 43x23x13,40,65,HOLD: enclosure fit candidate after decorative NOS omission; independent per-cell physical cutoff and connector/retention required,
 CHG,1,Matched 2S balance charger,2S 7.4V 8.4V 平衡充电器,28,40,Exact pack chemistry and connector; charge externally,
 G1,1 kit,Technic axle and detachable cradle/linkage parts (quantity pending),Technic 3L 十字轴 插销 8mm 孔距 支架 连接件,8,20,HOLD: 3L cross axle candidate; confirm motor and joiner engagement and exact cradle before purchase,
 A1,1,Mounts and harness kit,舵机摇臂 连杆 插销 3D打印支架 XT30 开关 保险丝 电阻 电容 线材,10,25,Verify dimensions and wire/circuit ratings; removable tray coupon not final exact fit,

@@ -1,0 +1,149 @@
+{
+  "cradle": {
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor": {
+      "pairs": 0,
+      "parts": []
+    }
+  },
+  "pins": [
+    {
+      "name": "front_L",
+      "center": [
+        -88.935,
+        -21.3,
+        13.8
+      ],
+      "stock": {
+        "pairs": 765,
+        "parts": [
+          "0121 39794.dat"
+        ]
+      },
+      "motor": {
+        "pairs": 0,
+        "parts": []
+      },
+      "cradle": {
+        "pairs": 345,
+        "parts": [
+          "Original mixed-anchor motor cradle v3"
+        ]
+      },
+      "unwanted_stock": []
+    },
+    {
+      "name": "front_R",
+      "center": [
+        -88.935,
+        21.3,
+        13.8
+      ],
+      "stock": {
+        "pairs": 766,
+        "parts": [
+          "0121 39794.dat"
+        ]
+      },
+      "motor": {
+        "pairs": 0,
+        "parts": []
+      },
+      "cradle": {
+        "pairs": 338,
+        "parts": [
+          "Original mixed-anchor motor cradle v3"
+        ]
+      },
+      "unwanted_stock": []
+    },
+    {
+      "name": "vertical1",
+      "center": [
+        -80.935,
+        -24,
+        16
+      ],
+      "stock": {
+        "pairs": 749,
+        "parts": [
+          "0121 39794.dat"
+        ]
+      },
+      "motor": {
+        "pairs": 0,
+        "parts": []
+      },
+      "cradle": {
+        "pairs": 23,
+        "parts": [
+          "Original mixed-anchor motor cradle v3"
+        ]
+      },
+      "unwanted_stock": []
+    },
+    {
+      "name": "vertical2",
+      "center": [
+        -64.935,
+        -24,
+        16
+      ],
+      "stock": {
+        "pairs": 750,
+        "parts": [
+          "0121 39794.dat"
+        ]
+      },
+      "motor": {
+        "pairs": 0,
+        "parts": []
+      },
+      "cradle": {
+        "pairs": 24,
+        "parts": [
+          "Original mixed-anchor motor cradle v3"
+        ]
+      },
+      "unwanted_stock": []
+    }
+  ],
+  "strap_paths": [
+    {
+      "x": -76.935,
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "motor": {
+        "pairs": 0,
+        "parts": []
+      },
+      "cradle_surface_crossings": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "x": -52.935,
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "motor": {
+        "pairs": 0,
+        "parts": []
+      },
+      "cradle_surface_crossings": {
+        "pairs": 0,
+        "parts": []
+      }
+    }
+  ],
+  "nonmanifold_edges": 0,
+  "signed_volume_mm3": 6496.119170296073,
+  "note": "Static mesh only; anchoring, straps, material strength, tolerances not physically validated."
+}
