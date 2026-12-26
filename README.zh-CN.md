@@ -12,14 +12,14 @@
 
 | 功能 | 设计 |
 |---|---|
-| 后驱 | 单高速 5292 Buggy 有刷马达、DRV8874 限流驱动 |
+| 后驱 | 单高速紧凑 M Pro（JV5030 候选）、DRV8874 限流驱动；装配采购待确认 |
 | 转向 | EMAX ES08MD II 金属齿数字舵机，连续角度指令 |
 | 主控 | Freenove ESP32-S3 WROOM N8R8/N16R8 + OV2640 |
 | 摄像头 | 本地 FPV，独立低优先级采集任务 |
 | 供电 | 2S 保护电池、保险丝、总开关、5V 3A UBEC |
 | 手机 | 直连私有 Wi-Fi，双语触屏控制，无云服务 |
 | 安全 | 手动解锁、松手停止、拒绝旧指令、200ms 失联保护目标 |
-| 成本 | 预计 **¥205–370**，含电池、充电器、摄像头（不含运费、工具） |
+| 成本 | 预计 **¥196–360**，含电池、充电器、摄像头（不含运费、工具） |
 
 ![电控架构](media/control-architecture.svg)
 
@@ -35,7 +35,7 @@ python3 tools/simulator.py
 
 浏览器打开 `http://127.0.0.1:8080` 即可体验真实控制界面的模拟版本。示例摄像画面为生成图，不是实物视频。实际汽车热点直连后访问 `http://192.168.4.1`，无需家用路由器或互联网。在普通 HTTP 下不保证完整 PWA 安装能力。
 
-<p align="center"><img src="docs/preview.webp" width="360" alt="真实移动浏览器的模拟界面截图"></p>
+<p align="center"><img src="docs/preview-landscape.webp" width="900" alt="真实横屏控制台模拟器截图"><img src="docs/preview.webp" width="300" alt="真实竖屏控制台模拟器截图"></p>
 
 ## 固件、装配、采购
 
@@ -45,18 +45,20 @@ pio run -d firmware
 
 先阅读[接线](hardware/WIRING.md)和[调试指南](docs/COMMISSIONING.md)。实际电机规格、驱动持续电流、转向限位和电池尺寸必须确认。固件默认调试锁定。
 
-<p align="center"><img src="mechanical/media/assembly-preview.webp" width="780" alt="原创 Blender 组件布局"></p>
-
-- [Blender 装配](mechanical/cad/packaging-concept.blend)、[爆炸图](mechanical/cad/exploded-concept.blend)、[GLB 三维](mechanical/cad/packaging-concept.glb)
+- 历史包络研究：[Blender 装配](mechanical/cad/packaging-concept.blend)、[爆炸图](mechanical/cad/exploded-concept.blend)、[GLB 三维](mechanical/cad/packaging-concept.glb)
 - [束带托架](mechanical/cad/strap-tray-mm.stl)、[舵机试装板](mechanical/cad/servo-fit-coupon-mm.stl)、[参数化生成器](mechanical/cad/generate.py)
-- [七件机械零件及安装说明](mechanical/docs/MECHANICAL.zh-CN.md)、[淘宝采购参考](hardware/BOM.zh-CN.md)、[源码及协议](docs/SOFTWARE.md)
+- [机械装配与支架](mechanical/docs/MECHANICAL.zh-CN.md)、[淘宝采购参考](hardware/BOM.zh-CN.md)、[源码及协议](docs/SOFTWARE.md)
 
-本仓库内原创三维文件只是电控组件布局研究，不是 42204 原车。已导入 810 个零件，数字模型轴距 160 mm；实际改装空间并非空旷，需要重排后桥，不能把高速电机直接塞进去。详细几何请使用上述 Studio 模型，参见[模型来源与采购复核](docs/MODEL-REFERENCE.md)。七件零件来自同型号公开 Buggy 改造清单；独立三线舵机需测量连杆与支架。保留原始零件，尽量不剪、不钻、不胶粘。
+本仓库内原创三维文件只是电控组件布局研究，不是 42204 原车。已导入 810 个零件，数字模型轴距 160 mm。真实网格检测显示原车不支持大 Buggy 直接装入；更紧凑的 M Pro 前置方案已找到零表面相交候选，支架、实际电机及同时装配仍待核验。详细几何请使用上述 Studio 模型，参见[模型来源与采购复核](docs/MODEL-REFERENCE.md)。原七件 Buggy 清单已不作为采购依据；当前根据实际轴长与支架确认通用零件。独立三线舵机仍需测量连杆与支架。保留原始零件，尽量不剪、不钻、不胶粘。
 
 ## 验证
+
+[分步安装与测量指南](docs/INSTALLATION.zh-CN.md) · [发版门禁与装配验收表](docs/RELEASE-GATES.md)：当前仅为源码及工程设计，未通过实际安装、电流和实机验收前不标为可直接组装或量产。
 
 本地 C++ 控制安全、GPIO 冲突检查、HTTP 模拟器、JavaScript、实际 Chromium 手机界面及 CAD 几何检查通过；S3 固件目标编译受 Arduino 依赖下载阻塞，未生成可刷写二进制。实物安装与性能尚待测试。[软件验证记录](docs/software-validation.md) · [工程记录](docs/ENGINEERING-RECORD.md)。
 
 ## 许可
 
 原创代码、模型和文档采用 [MIT](LICENSE)。独立个人工程，与 LEGO/Toyota/BricksRC/BuWizz 及相关厂家无关联。第三方工具维持各自许可证，公开参考已注明出处，不转载原厂 CAD 或付费说明。
+
+Mechanical trial / 机械试装：[M马达可拆支架试装模型（Blender）](mechanical/motor/original-M-trial-cradle.blend)；not a verified final mounting part / 不是已验收固定件。

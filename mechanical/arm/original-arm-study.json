@@ -1,6 +1,284 @@
 {
-  "objects": 16,
-  "mesh_objects": 15,
+  "front_bound_mm": -148.81211519241333,
+  "wheelbase_mm": 160,
+  "front_rear_track_mm": [
+    104,
+    96
+  ],
+  "arm_shoulder_mm": [
+    -166.0,
+    0.0,
+    46.0
+  ],
+  "link_lengths_mm": [
+    50.0,
+    56.0
+  ],
+  "yaw_limit_deg": 32.0,
+  "fixed_gripper_offset_deg": -22.189039371618236,
+  "pick_deg": [
+    44.19128032405766,
+    -112.00224095243942
+  ],
+  "stow_deg": [
+    78.0,
+    -145.0
+  ],
+  "pickup_wrist_mm": [
+    -223.0,
+    0.0,
+    29.000000000000014
+  ],
+  "pickup_pad_center_mm": [
+    -223.0,
+    0.0,
+    9.000000000000014
+  ],
+  "pickup_beyond_nose_mm": 74.18788480758667,
+  "yaw32_pad_center_mm": [
+    -214.33874148091627,
+    30.205398061292676,
+    9.000000000000014
+  ],
+  "sweep_samples": 243,
+  "sweep_overlapping_car_envelopes": [],
+  "minimum_sweep_ground_clearance_mm": 1.5,
+  "minimum_sampled_gripper_to_platform_clearance_mm": 9.864,
+  "self_collision_limit": "Gripper vs own platform sampled capsule distance only; all arm link/pivot/servo stack clearance, wiring and actual part fit remain unvalidated.",
+  "grid_reachable_valid_pose_count": 4501,
+  "grid_6to14mm_height_count": 982,
+  "grid_6to14mm_bounds_mm": [
+    [
+      -262.22,
+      -50.99,
+      6.34
+    ],
+    [
+      -160.85,
+      50.99,
+      13.99
+    ]
+  ],
+  "mount_candidate_crossmember": "0485 40490.dat at x approx -121, z approx 21.8",
+  "mount_rail_centerlines_y_mm": [
+    -24,
+    24
+  ],
+  "mount_stock_overlap": [
+    "0487 89678.dat",
+    "0490 89678.dat",
+    "0492 34103.dat",
+    "0494 34103.dat",
+    "0506 3832.dat",
+    "0507 3832.dat",
+    "0518 4865b.dat",
+    "0519 4865b.dat"
+  ],
+  "mount_status": "HOLD: existing bumper fascia and attachment fasteners obstruct proposed two chassis-supported rails; no pin lock or structural test. Concept uses temporarily hidden obstructing parts only; actual replacement/retention must be checked, no blind disassembly.",
+  "arm_estimated_mass_g": 77.6,
+  "arm_cg_pick_mm": [
+    -186.04,
+    0.0,
+    43.62
+  ],
+  "tip_cases": [
+    {
+      "vehicle_mass_g": 300,
+      "vehicle_CG_x_mm": -35,
+      "payload_g": 10,
+      "combined_cg_x_mm": -70.09,
+      "front_tip_margin_mm": 10.85,
+      "restoring_g_mm": 4205.9
+    },
+    {
+      "vehicle_mass_g": 300,
+      "vehicle_CG_x_mm": -35,
+      "payload_g": 30,
+      "combined_cg_x_mm": -77.59,
+      "front_tip_margin_mm": 3.35,
+      "restoring_g_mm": 1364.7
+    },
+    {
+      "vehicle_mass_g": 300,
+      "vehicle_CG_x_mm": 0,
+      "payload_g": 10,
+      "combined_cg_x_mm": -43.0,
+      "front_tip_margin_mm": 37.94,
+      "restoring_g_mm": 14705.9
+    },
+    {
+      "vehicle_mass_g": 300,
+      "vehicle_CG_x_mm": 0,
+      "payload_g": 30,
+      "combined_cg_x_mm": -51.83,
+      "front_tip_margin_mm": 29.11,
+      "restoring_g_mm": 11864.7
+    },
+    {
+      "vehicle_mass_g": 300,
+      "vehicle_CG_x_mm": 30,
+      "payload_g": 10,
+      "combined_cg_x_mm": -19.78,
+      "front_tip_margin_mm": 61.16,
+      "restoring_g_mm": 23705.9
+    },
+    {
+      "vehicle_mass_g": 300,
+      "vehicle_CG_x_mm": 30,
+      "payload_g": 30,
+      "combined_cg_x_mm": -29.75,
+      "front_tip_margin_mm": 51.19,
+      "restoring_g_mm": 20864.7
+    },
+    {
+      "vehicle_mass_g": 400,
+      "vehicle_CG_x_mm": -35,
+      "payload_g": 10,
+      "combined_cg_x_mm": -62.89,
+      "front_tip_margin_mm": 18.05,
+      "restoring_g_mm": 8799.9
+    },
+    {
+      "vehicle_mass_g": 400,
+      "vehicle_CG_x_mm": -35,
+      "payload_g": 30,
+      "combined_cg_x_mm": -69.2,
+      "front_tip_margin_mm": 11.74,
+      "restoring_g_mm": 5958.7
+    },
+    {
+      "vehicle_mass_g": 400,
+      "vehicle_CG_x_mm": 0,
+      "payload_g": 10,
+      "combined_cg_x_mm": -34.18,
+      "front_tip_margin_mm": 46.76,
+      "restoring_g_mm": 22799.9
+    },
+    {
+      "vehicle_mass_g": 400,
+      "vehicle_CG_x_mm": 0,
+      "payload_g": 30,
+      "combined_cg_x_mm": -41.62,
+      "front_tip_margin_mm": 39.32,
+      "restoring_g_mm": 19958.7
+    },
+    {
+      "vehicle_mass_g": 400,
+      "vehicle_CG_x_mm": 30,
+      "payload_g": 10,
+      "combined_cg_x_mm": -9.57,
+      "front_tip_margin_mm": 71.37,
+      "restoring_g_mm": 34799.9
+    },
+    {
+      "vehicle_mass_g": 400,
+      "vehicle_CG_x_mm": 30,
+      "payload_g": 30,
+      "combined_cg_x_mm": -17.98,
+      "front_tip_margin_mm": 62.96,
+      "restoring_g_mm": 31958.7
+    },
+    {
+      "vehicle_mass_g": 550,
+      "vehicle_CG_x_mm": -35,
+      "payload_g": 10,
+      "combined_cg_x_mm": -56.33,
+      "front_tip_margin_mm": 24.61,
+      "restoring_g_mm": 15690.9
+    },
+    {
+      "vehicle_mass_g": 550,
+      "vehicle_CG_x_mm": -35,
+      "payload_g": 30,
+      "combined_cg_x_mm": -61.4,
+      "front_tip_margin_mm": 19.54,
+      "restoring_g_mm": 12849.7
+    },
+    {
+      "vehicle_mass_g": 550,
+      "vehicle_CG_x_mm": 0,
+      "payload_g": 10,
+      "combined_cg_x_mm": -26.14,
+      "front_tip_margin_mm": 54.8,
+      "restoring_g_mm": 34940.9
+    },
+    {
+      "vehicle_mass_g": 550,
+      "vehicle_CG_x_mm": 0,
+      "payload_g": 30,
+      "combined_cg_x_mm": -32.13,
+      "front_tip_margin_mm": 48.81,
+      "restoring_g_mm": 32099.7
+    },
+    {
+      "vehicle_mass_g": 550,
+      "vehicle_CG_x_mm": 30,
+      "payload_g": 10,
+      "combined_cg_x_mm": -0.26,
+      "front_tip_margin_mm": 80.68,
+      "restoring_g_mm": 51440.9
+    },
+    {
+      "vehicle_mass_g": 550,
+      "vehicle_CG_x_mm": 30,
+      "payload_g": 30,
+      "combined_cg_x_mm": -7.04,
+      "front_tip_margin_mm": 73.9,
+      "restoring_g_mm": 48599.7
+    },
+    {
+      "vehicle_mass_g": 700,
+      "vehicle_CG_x_mm": -35,
+      "payload_g": 10,
+      "combined_cg_x_mm": -52.27,
+      "front_tip_margin_mm": 28.67,
+      "restoring_g_mm": 22581.9
+    },
+    {
+      "vehicle_mass_g": 700,
+      "vehicle_CG_x_mm": -35,
+      "payload_g": 30,
+      "combined_cg_x_mm": -56.5,
+      "front_tip_margin_mm": 24.44,
+      "restoring_g_mm": 19740.7
+    },
+    {
+      "vehicle_mass_g": 700,
+      "vehicle_CG_x_mm": 0,
+      "payload_g": 10,
+      "combined_cg_x_mm": -21.16,
+      "front_tip_margin_mm": 59.78,
+      "restoring_g_mm": 47081.9
+    },
+    {
+      "vehicle_mass_g": 700,
+      "vehicle_CG_x_mm": 0,
+      "payload_g": 30,
+      "combined_cg_x_mm": -26.16,
+      "front_tip_margin_mm": 54.78,
+      "restoring_g_mm": 44240.7
+    },
+    {
+      "vehicle_mass_g": 700,
+      "vehicle_CG_x_mm": 30,
+      "payload_g": 10,
+      "combined_cg_x_mm": 5.5,
+      "front_tip_margin_mm": 86.44,
+      "restoring_g_mm": 68081.9
+    },
+    {
+      "vehicle_mass_g": 700,
+      "vehicle_CG_x_mm": 30,
+      "payload_g": 30,
+      "combined_cg_x_mm": -0.16,
+      "front_tip_margin_mm": 80.78,
+      "restoring_g_mm": 65240.7
+    }
+  ],
+  "worst_front_tip_margin_mm": 3.35,
+  "limitations": "AABB swept capsule sampling conservative and discrete, not solid collision/contact test. Static level-ground only; vehicle mass/CG, joint angles, servo envelope and grip strength require physical measurement. The arm is a slow toy gripper for 10\u201330g objects; vehicle stationary and traction disabled.",
+  "objects": 21,
+  "mesh_objects": 21,
   "all_objects_original": true,
-  "assembly_status": "concept only; 10-30g lightweight toy objects planning target; stationary pickup only; verify reach, torque, stability, power budget, safe stop, pinch hazards, mounting structure."
+  "assembly_status": "concept only; front crossmember mount HOLD, no arm firmware or physical test"
 }

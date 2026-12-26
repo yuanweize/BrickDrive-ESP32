@@ -1,0 +1,242 @@
+{
+  "status": "HOLD \u2014 no complete mechanical installation or production release verified",
+  "reference": {
+    "stock_parts": 810,
+    "stock_surface_triangles": 1728266,
+    "CAD_external_dimensions_mm": [
+      297.624,
+      135.753,
+      90.599
+    ],
+    "wheelbase_mm": 160,
+    "scope": "private third-party stock-model engineering measurements; no source/mesh redistributed"
+  },
+  "untouched_stock": {
+    "motor": {
+      "evaluated": 108,
+      "zero_surface_candidates": 0,
+      "best_intersecting_parts": 12,
+      "triangle_pairs": 4067
+    },
+    "servo": {
+      "evaluated": 70,
+      "zero_surface_candidates": 0,
+      "best_intersecting_parts": 3,
+      "triangle_pairs": 802
+    },
+    "camera": {
+      "evaluated": 36,
+      "zero_surface_candidates": 24,
+      "best_intersecting_parts": 0,
+      "triangle_pairs": 0
+    },
+    "battery": {
+      "evaluated": 82,
+      "zero_surface_candidates": 0,
+      "best_intersecting_parts": 4,
+      "triangle_pairs": 556
+    },
+    "driver": {
+      "evaluated": 40,
+      "zero_surface_candidates": 36,
+      "best_intersecting_parts": 0,
+      "triangle_pairs": 0
+    },
+    "regulator": {
+      "evaluated": 37,
+      "zero_surface_candidates": 28,
+      "best_intersecting_parts": 0,
+      "triangle_pairs": 0
+    }
+  },
+  "compact_L": {
+    "official_body_mm": [
+      24,
+      31.6,
+      56
+    ],
+    "rear_axis_mesh_tests": 176,
+    "rear_axis_zero": 0,
+    "front_after_13_fake_engine_omissions_tests": 96,
+    "front_zero": 0,
+    "front_best_intersecting_parts": 4,
+    "crossmember_inner_gap_mm": 56
+  },
+  "preferred_M_candidate": {
+    "official_body_proxy_mm": [
+      23.201,
+      23.6,
+      48
+    ],
+    "selected_clone": "CaDA JV5030 M Pro candidate; actual SKU dimensions/current/shaft need vendor confirmation",
+    "front_after_13_fake_engine_omissions_tests": 592,
+    "front_13_zero": 0,
+    "front_after_17_engine_unit_omissions_tests": 116,
+    "front_17_zero": 112,
+    "candidate_output_face_mm": [
+      -38.935,
+      0,
+      21.799
+    ],
+    "existing_joiner_forward_face_x_mm": -28.935,
+    "drive_axis": "longitudinal +X, same y0,z21.799 as stock rear differential path",
+    "stock_surface_crossings": 0,
+    "virtual_engine_only_omissions": [
+      "0137 22961.dat",
+      "0138 32014.dat",
+      "0139 43093.dat",
+      "0147 3737.dat",
+      "0150 4368.dat",
+      "0151 4368.dat",
+      "0152 4368.dat",
+      "0153 4368.dat",
+      "0154 4368.dat",
+      "0155 4368.dat",
+      "0230 40490.dat",
+      "0231 4369.dat",
+      "0232 4369.dat",
+      "0233 4369.dat",
+      "0234 4369.dat",
+      "0235 4369.dat",
+      "0236 4369.dat"
+    ],
+    "retained": "frame 39794, 2 transverse 2391 beams, rear differential & joiner chain, steering, original exterior",
+    "3L_axle_nominal_mm": 24,
+    "gap_mm": 10,
+    "nominal_engagement_mm": {
+      "motor": 7,
+      "joiner": 7
+    },
+    "unwanted_axle_intersections": [],
+    "intentional_axle_mating_surfaces": [
+      "motor axle hub",
+      "stock transverse crossmember center hole",
+      "stock 3L joiner"
+    ],
+    "disclaimer": "Static mesh/tolerance probe; no torque, actual pin friction, body/shaft tolerances, operating tests or physical verification."
+  },
+  "trial_cradle": {
+    "original_rails_mm": [
+      53,
+      6,
+      7
+    ],
+    "hole_mm": 5.0,
+    "hole_center_x_mm": [
+      -88.935,
+      -40.935
+    ],
+    "hole_center_z_mm": 13.8,
+    "side_rail_y_mm": [
+      -16.5,
+      16.5
+    ],
+    "slat_mm": [
+      6,
+      33,
+      2.5
+    ],
+    "slat_bottom_z_mm": 7.5,
+    "stock_mesh_crossings": 0,
+    "motor_mesh_crossings": 0,
+    "front_2L_pins": "only intended frame/cradle bore surface contacts, zero motor surface crossings",
+    "rear_3L_pins": "REJECT current pose: right motor housing contact (108 triangle pairs), left additional stock contacts. No purchase/installation approval.",
+    "vertical_alternative": "REJECT full solution: two negative-Y holes pass individual static checks, positive-Y holes blocked by stock support; no four-point mount.",
+    "all_anchors_verified": false
+  },
+  "electronics_joint_partial": {
+    "three_components": {
+      "camera": {
+        "center_mm": [
+          -32.0,
+          0.0,
+          75.0
+        ],
+        "rotation": "Lens forward, transverse board",
+        "zero_surface_crossings": true
+      },
+      "driver": {
+        "center_mm": [
+          10.0,
+          1.0,
+          59.0
+        ],
+        "rotation": "Z0",
+        "zero_surface_crossings": true
+      },
+      "regulator": {
+        "center_mm": [
+          60.0,
+          1.0,
+          59.0
+        ],
+        "rotation": "Z90",
+        "zero_surface_crossings": true
+      }
+    },
+    "joint_combinations": 14392,
+    "minimum_sampled_stock_clearance_mm": 4.0646,
+    "min_pairwise_axis_gap_mm": 26.505,
+    "camera_center_ray_clear": true,
+    "camera_sampled_clear_rays": 6,
+    "camera_total_rays": 9,
+    "scope": "authored camera/BEC and manufacturer driver geometry, no actual mount/connector/optical calibration"
+  },
+  "battery": {
+    "original_1000mAh": "HOLD",
+    "smaller_envelopes": [
+      {
+        "name": "Generic 650\u2013850mAh target body",
+        "body_mm": [
+          55,
+          28,
+          15
+        ],
+        "source": null,
+        "connector_allowance_mm": [
+          16,
+          12,
+          12
+        ],
+        "tested": 36,
+        "zero_surface_and_containment": 0
+      },
+      {
+        "name": "600mAh 7.4V body example",
+        "body_mm": [
+          57,
+          30,
+          12
+        ],
+        "source": "https://betafpv.com/products/600mah-2s-lipo-battery-2pcs",
+        "connector_allowance_mm": [
+          16,
+          12,
+          12
+        ],
+        "tested": 36,
+        "zero_surface_and_containment": 0
+      },
+      {
+        "name": "850mAh 7.4V RC car body example",
+        "body_mm": [
+          58,
+          32,
+          20
+        ],
+        "source": "https://gensace.de/products/gens-ace-850mah-7-4v-2s1p-60c-lipo-battery-pack-with-ec2-plug",
+        "connector_allowance_mm": [
+          16,
+          12,
+          12
+        ],
+        "tested": 36,
+        "zero_surface_and_containment": 0
+      }
+    ],
+    "selected": null
+  },
+  "steering": "EMAX ES08MD II HOLD: best 3 intersecting stock parts; no validated horn/rack linkage or sweep. Keep stock steering untouched.",
+  "method": "BVH triangle surface intersection epsilon0.02mm; sampled vertex clearance not exact minimum distance. Open LDraw geometries do not prove volumetric containment; mechanical load, fasteners, wiring, steering movement, charging safety and real hardware remain untested.",
+  "next": "measure actual clone motor/body/cable/port, redesign cradle anchor preserving validated stock structure, select battery after measured cavity, solve servo/rack link, bench assemble and conduct physical commissioning before release."
+}

@@ -20,24 +20,37 @@ class Handler(SimpleHTTPRequestHandler):
    self.sendj(200,dict(s,mode='simulator',ready=True,fault='',battery_mv=7400,camera=True));return
   super().do_GET()
  def do_POST(self):
-  if self.headers.get('Origin') not in ('http://'+self.headers.get('Host',''),):self.sendj(403,{});return
+  if self.headers.get('Host')!='127.0.0.1:8080' or self.headers.get('Origin')!='http://127.0.0.1:8080':self.sendj(403,{});return
+  if self.path not in ('/api/session','/api/control'):self.sendj(404,{});return
+  # Read bounded request body outside the shared state lock so a slow client cannot monopolize it.
+  try:
+   n=int(self.headers.get('Content-Length','0'));check(0<=n<512)
+   self.connection.settimeout(.3)
+   body=self.rfile.read(n);check(len(body)==n)
+   if self.path=='/api/control':
+    check(n>0)
+    p=parse_qs(body.decode(),strict_parsing=True)
+    check(set(p)=={'token','seq','throttle','steer','arm','held','engage'} and all(len(v)==1 for v in p.values()))
+    seq,t,s,a,h,e=(int(p[k][0]) for k in ('seq','throttle','steer','arm','held','engage'))
+    check(1<=seq<=2147483647 and -100<=t<=100 and -100<=s<=100 and a in (0,1) and h in (0,1) and e in (0,1))
+  except (ValueError,KeyError,UnicodeError,TimeoutError,OSError):self.sendj(400,{'ok':False});return
   with lock:
    expired()
    if self.path=='/api/session':
-    stop();state.update(token=secrets.token_hex(8),seq=0);self.sendj(200,{'token':state['token']});return
-   if self.path!='/api/control':self.sendj(404,{});return
-   try:
-    n=int(self.headers.get('Content-Length','0'));check(0<n<512)
-    p=parse_qs(self.rfile.read(n).decode());check(p['token'][0]==state['token'] and state['token'])
-    seq,t,s,a,h,e=(int(p[k][0]) for k in ('seq','throttle','steer','arm','held','engage'));check(seq>state['seq'] and -100<=t<=100 and -100<=s<=100 and a in (0,1) and h in (0,1) and e in (0,1))
-    state['seq']=seq
-    if not a:stop()
-    elif not state['armed']:
-     check(e and not (h or t or s));state['armed']=True
-    elif e:raise AssertionError()
-    elif h:state.update(throttle=t,steer=s)
-    else:state.update(throttle=0,steer=0)
-    state['last']=time.monotonic();self.sendj(200,{'ok':True})
-   except (ValueError,KeyError,AssertionError):self.sendj(409,{'ok':False})
+    stop();state.update(token=secrets.token_hex(8),seq=0);code=200;response={'token':state['token']}
+   else:
+    try:
+     check(p['token'][0]==state['token'] and state['token'])
+     check(seq>state['seq'])
+     state['seq']=seq
+     if not a:stop()
+     elif not state['armed']:
+      check(e and not (h or t or s));state['armed']=True
+     elif e:raise ValueError('duplicate engage')
+     elif h:state.update(throttle=t,steer=s)
+     else:state.update(throttle=0,steer=0)
+     state['last']=time.monotonic();code=200;response={'ok':True}
+    except ValueError:code=409;response={'ok':False}
+  self.sendj(code,response)
 if __name__=='__main__':
  print('SIMULATION ONLY: http://127.0.0.1:8080',flush=True); ThreadingHTTPServer(('127.0.0.1',8080),Handler).serve_forever()

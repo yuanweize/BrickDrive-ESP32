@@ -1,6 +1,8 @@
 # Final selected design — module wiring
 
-A single Buggy brushed motor, DRV8874 current-regulated PH/EN driver, EMAX ES08MD II digital RC steering servo, Freenove ESP32-S3 WROOM OV2640 N8R8/N16R8, protected 2S battery. This is a toy. Verify actual module schematics and connectors before wiring.
+![Bench connection reference](../media/bench-wiring.svg)
+
+One compact M-format high-speed brushed motor candidate, DRV8874 current-regulated PH/EN driver, EMAX ES08MD II digital RC steering servo, Freenove ESP32-S3 WROOM OV2640 N8R8/N16R8, protected 2S battery. This is a toy. Verify actual module schematics and connectors before wiring.
 
 | Rail | Reference connection |
 |---|---|

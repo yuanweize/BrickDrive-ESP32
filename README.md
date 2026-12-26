@@ -12,14 +12,14 @@
 
 | Feature | Design |
 |---|---|
-| Drive | Single 5292-format high-speed Buggy brushed motor; DRV8874 regulated bridge |
+| Drive | Compact high-speed M Pro format (JV5030 candidate), DRV8874 regulated bridge; purchase pending fit |
 | Steering | EMAX ES08MD II metal-gear digital RC servo with continuous commanded angles |
 | Controller | Freenove ESP32-S3 WROOM camera N8R8/N16R8 + OV2640 |
 | FPV | Local JPEG camera preview, separate low-priority capture service |
 | Power | Protected 2S battery, physical switch/fuse, 5V 3A UBEC |
 | Interface | Touch control in mobile browser; direct local WPA2 Wi-Fi; Chinese/English |
 | Safety | Neutral arm, touch dead-man, stale sequence rejection, 200ms timeout target, fault and voltage protection |
-| Budget | CNY 205–370 excluding shipping/tools; planning estimate |
+| Budget | CNY 196–360 excluding shipping/tools; planning estimate |
 
 ![Control architecture](media/control-architecture.svg)
 
@@ -35,7 +35,7 @@ python3 tools/simulator.py
 
 Open `http://127.0.0.1:8080`. The real browser UI includes a clearly identified synthetic camera demo frame and does not access motors. On hardware connect directly to the car's private Wi-Fi and visit `http://192.168.4.1`; no router, internet or subscription needed. Full PWA installation is not guaranteed over plain HTTP.
 
-<p align="center"><img src="docs/preview.webp" width="360" alt="Actual mobile-browser simulator screenshot with generated demo camera frame"></p>
+<p align="center"><img src="docs/preview-landscape.webp" width="900" alt="Actual landscape cockpit simulator screenshot"><img src="docs/preview.webp" width="300" alt="Actual portrait cockpit simulator screenshot"></p>
 
 ## Firmware & mechanical design
 
@@ -45,18 +45,20 @@ pio run -d firmware
 
 Use the exact module variants and follow the [wiring](hardware/WIRING.md) and [commissioning](docs/COMMISSIONING.md) guides. The default firmware commissioning lock prevents motor operation. Real motor current, steering endpoints, thermal load and camera latency require measurement.
 
-<p align="center"><img src="mechanical/media/assembly-preview.webp" width="780" alt="Original Blender packaging layout"></p>
-
-- Editable [Blender assembly](mechanical/cad/packaging-concept.blend), [exploded view](mechanical/cad/exploded-concept.blend) and [GLB](mechanical/cad/packaging-concept.glb)
+- Historical envelope study: editable [Blender assembly](mechanical/cad/packaging-concept.blend), [exploded view](mechanical/cad/exploded-concept.blend) and [GLB](mechanical/cad/packaging-concept.glb)
 - [Strap tray STL](mechanical/cad/strap-tray-mm.stl), [servo fit coupon STL](mechanical/cad/servo-fit-coupon-mm.stl), [parametric generator](mechanical/cad/generate.py), [geometry report](mechanical/cad/geometry-report.json)
 - [Mechanical measurements & install](mechanical/docs/MECHANICAL.md), [procurement table](hardware/BOM.csv), [protocol and software](docs/SOFTWARE.md)
 
-The included original CAD is only an independent component packaging study; it is not the 42204 car. Private import resolved 810 part placements, a 160 mm wheelbase, and evidence that the full stock rear chassis needs rearrangement for the Buggy motor. Use the linked Studio assembly for detailed set geometry. See [model reference and procurement review](docs/MODEL-REFERENCE.md). Seven additional Technic parts follow the public single-Buggy route; the independent RC servo mount and linkage require measuring actual geometry.
+The included original CAD is only an independent component packaging study; it is not the 42204 car. Private import resolved 810 part placements and a 160 mm wheelbase. True mesh checks rejected a drop-in Buggy motor; the compact M-format front driveline candidate has zero stock surface crossings after the identified fake-engine group is omitted in CAD. Mounts and all-parts fit remain held. Use the linked Studio assembly for detailed set geometry. See [model reference and procurement review](docs/MODEL-REFERENCE.md). The old seven-part Buggy list is historical, not the current shopping list. The candidate direct 3L shaft and cradle must be verified before buying.
 
 ## Verification
+
+[Step-by-step installation and measurement guide](docs/INSTALLATION.md) · [Release gates and assembly readiness](docs/RELEASE-GATES.md). The design is a source-preview configuration until target build, exact component selection, mechanical fit and physical commissioning pass.
 
 Native safety and pin checks, loopback HTTP integration, JavaScript syntax, actual mobile Chromium UI and CAD geometry checks passed. The S3 target build is **not verified** because the Arduino framework package mirror was unavailable. No hardware binary or physical test results supplied. See [software verification](docs/software-validation.md) and [engineering record](docs/ENGINEERING-RECORD.md). Run `bash tools/check.sh` for repeatable host checks. Manual CI workflow provided, not claimed green.
 
 ## Acknowledgments & licensing
 
 Independent hobby engineering, not affiliated with LEGO, Toyota, BricksRC, BuWizz, Espressif or Texas Instruments. Original source, models and docs are [MIT licensed](LICENSE). Third-party dependencies retain their own licenses. Sources in [mechanical guide](mechanical/docs/MECHANICAL.md) and [hardware guide](hardware/WIRING.md). No proprietary CAD, paid instructions or product photographs redistributed.
+
+Mechanical trial / 机械试装：[M-format trial cradle (Blender)](mechanical/motor/original-M-trial-cradle.blend)；not a verified final mounting part / 不是已验收固定件。

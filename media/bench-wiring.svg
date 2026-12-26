@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="800" viewBox="0 0 1360 800" role="img" aria-labelledby="title description">
+<title id="title">BrickDrive bench wiring reference</title><desc id="description">Power and signal routes for the unassembled prototype. Verify exact carrier pin labels and polarity before connecting.</desc>
+<defs><marker id="signal" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#6dd3f5"/></marker><marker id="power" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#ffa35c"/></marker></defs>
+<rect width="1360" height="800" rx="25" fill="#0b1623"/>
+<g font-family="system-ui,sans-serif">
+<text x="50" y="58" fill="#ffa35c" font-weight="bold" font-size="21" letter-spacing="3">BRICKDRIVE / HARDWARE REFERENCE</text>
+<text x="50" y="108" fill="#f3f8fc" font-size="39" font-weight="bold">Bench connections before mechanical fitting</text>
+<text x="50" y="140" fill="#b0c5d6" font-size="19">Functional pin names, not a physical wiring photograph. Check exact board variant.</text>
+<g fill="#152b3c" stroke="#3b556a" stroke-width="2">
+<rect x="50" y="198" width="245" height="130" rx="16"/><rect x="50" y="380" width="245" height="104" rx="16"/>
+<rect x="50" y="536" width="245" height="105" rx="16"/>
+<rect x="422" y="200" width="375" height="230" rx="16"/><rect x="422" y="490" width="375" height="150" rx="16"/>
+<rect x="925" y="198" width="382" height="219" rx="16"/><rect x="925" y="458" width="382" height="78" rx="16"/><rect x="925" y="575" width="382" height="84" rx="16"/>
+</g>
+<g fill="#f1f7fc" font-weight="bold" font-size="24">
+<text x="70" y="235">2S battery</text><text x="70" y="417">Switch + fuse</text><text x="70" y="572">5V UBEC</text>
+<text x="445" y="241">ESP32-S3 WROOM</text><text x="445" y="532">Battery sense</text>
+<text x="949" y="240">DRV8874 carrier</text><text x="949" y="491">Brushed drive motor</text><text x="949" y="611">RC steering servo</text>
+</g>
+<g fill="#b6ccd9" font-size="18">
+<text x="70" y="268">7.4V nominal / 8.4V max</text><text x="70" y="296">Verified cell protection</text>
+<text x="70" y="447">Rated connector + wiring</text>
+<text x="70" y="601">5V / 3A candidate</text><text x="70" y="623">Verify peak load</text>
+<text x="445" y="273">Camera ribbon → CAM connector</text>
+<text x="445" y="301" fill="#6dd3f5">GPIO21 → EN (PWM)</text><text x="445" y="328" fill="#6dd3f5">GPIO42 → PH</text>
+<text x="445" y="355" fill="#6dd3f5">GPIO40 → nSLEEP</text><text x="445" y="382" fill="#6dd3f5">GPIO39 ← nFAULT</text><text x="445" y="409" fill="#6dd3f5">GPIO41 → servo PWM</text>
+<text x="445" y="563">Pack+ → 100kΩ → ADC node</text><text x="445" y="590">ADC node → GPIO1; 33kΩ to GND</text><text x="445" y="614">100nF bypass; calibrate with DMM</text>
+<text x="949" y="274">VM / GND → switched pack</text><text x="949" y="302">PMODE: verify PH/EN setting</text>
+<text x="949" y="330">nSLEEP: external 10kΩ pull-down</text><text x="949" y="358">nFAULT: 10kΩ pull-up to 3.3V</text><text x="949" y="386">Current limit: exact carrier required</text>
+<text x="949" y="514">OUT1 / OUT2 → verified motor terminals</text><text x="949" y="639">5V + GND + GPIO41 signal</text>
+</g>
+<g fill="none" stroke="#ffa35c" stroke-width="4" marker-end="url(#power)">
+<path d="M172 328V380"/><path d="M172 484V536"/><path d="M295 432H325V175H1116V198"/><path d="M295 575H358V420H422"/><path d="M295 603H379V695H1116V659"/><path d="M325 432V510H422"/><path d="M1116 417V458"/>
+</g>
+<g stroke="#6dd3f5" stroke-width="3" marker-end="url(#signal)" fill="none"><path d="M797 302H855V302H925"/><path d="M925 358H876V355H797"/><path d="M797 409H836V610H925"/><path d="M610 490V430"/></g>
+<g fill="#a8bdce" font-size="17"><text x="50" y="744">Orange: power distribution  ·  Cyan: control / sensing  ·  All GND returns common; use appropriate wire ratings.</text><text x="50" y="770">No simultaneous 5V/USB backfeed. Disable SD card because drive pins use that header group. No guaranteed physical fit.</text></g>
+</g></svg>

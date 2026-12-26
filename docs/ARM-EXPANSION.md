@@ -1,15 +1,25 @@
 # Optional light-object pickup module / 可拆卸轻物抓取扩展
 
-One controller, two mutually exclusive operating modes: **DRIVE** and **PICK**. The RC/FPV car remains the base configuration. The arm is a future detachable accessory, not a second car or an extra compulsory purchase. This document defines a reserved interface and commissioning plan; no physical gripper, feedback sensors, or arm firmware have been tested.
+One controller, two mutually exclusive operating modes: **DRIVE** and **PICK**. The RC/FPV car remains the base configuration. The arm is a future detachable accessory, not a second car or an extra compulsory purchase. This document defines a reserved interface and commissioning plan; no physical gripper or feedback sensors have been tested. Arm firmware, UI and interlocks are not implemented.
 
-## Mechanical concept
+## Forward folding mechanical concept
 
-- Use a removable 8 mm Technic-grid crossmember tied to both chassis rails, near the rear/centre wheelbase. Never mount to the cosmetic wing, roof panels or a single unsupported axle. Retain the original exterior in driving mode.
-- Four standard positional servo channels: base yaw, shoulder pitch, elbow pitch, and a two-finger gripper. Choose short 35–45 mm arm links, light plastic arms, rounded soft fingertips and mechanical travel stops. No heavy metal brackets, sharp tips or high-force end effector.
-- Preliminary payload target: lightweight toy bricks or paper objects, **10–30 g**, at roughly 60 mm horizontal reach. This is a conservative design target only. The stock car has a 160 mm CAD wheelbase and 96/104 mm rear/front track; keep the battery low and the arm stowed near the centreline.
-- Avoid significant top weight. Low-speed operation with the arm detached/stowed; pickup only while stationary. Test tipping margins in both directions using actual body, battery, arm, payload and wheel-contact positions. No carrying people, pets, hot objects, fragile objects, or liquids.
-- Example: 30 g payload at 60 mm produces 0.18 kgf·cm shoulder moment; an assumed 40 g arm at a 30 mm centre of gravity adds 0.12 kgf·cm. Actual link masses, wrist servo and friction add more. Stall torque is not usable continuous torque. Derate joints and measure temperature/current and actual payload, after fitting.
-- Mechanically constrain stow and motion so power removal does not create an uncontrolled fall, pinch or trapped object. Always handle light objects over a clear surface.
+The prior short roof concept is superseded by a front chassis-supported arm. Use a removable 8 mm Technic-grid crossmember connected to both rails, not the decorative fascia, roof or wing. Stock geometry shows eight fascia/fastener part envelopes obstruct the candidate support path; their temporary omission in the private render is not approval to remove them. A reversible load-bearing mount remains **HOLD**.
+
+| Geometry | Study value |
+|---|---:|
+| Shoulder–elbow / elbow–wrist | 50 / 56 mm |
+| Shoulder axis / front of vehicle | X −166 / −148.81 mm |
+| Gripper target | X −223 mm, Z 9 mm |
+| Reach in front of nose at target | 74.2 mm |
+| Base yaw range | ±32° |
+| Studied stow | shoulder 78°, elbow −145° |
+
+Four positional servo channels: base yaw, shoulder pitch, elbow pitch, gripper. The jaw is a low-force toy-object gripper, no active wrist-pitch joint. The mathematical inverse kinematic example can be reproduced with `python3 tools/arm_workspace.py`. It never controls hardware.
+
+243 discrete moving-arm poses had zero stock-car envelope overlap in the sampled test, minimum ground clearance only 1.5 mm; corrected folded gripper-to-platform sampled clearance 9.864 mm. 982 filtered low-height poses spanned roughly X −262 to −161mm and Y ±51mm. This is a conservative discrete envelope study, not solid/continuous collision proof or guaranteed workspace. Servo housings, link interference, cable bend, physical ground variation and hard stops still need testing.
+
+The calculated arm mass is 77.6g using assumed masses. A 30g object and 300g front-heavy car (CG X−35mm) leaves only 3.35mm static front-tip margin. Actual mass and center of gravity must be measured after installing powertrain and battery. Begin with unloaded low-force movement, then at most a 10g toy object until stability and mechanical support are established. The 10–30g payload is a planning target, not a guarantee. Never drive while manipulating. Keep arm stowed/removed for normal driving, provide passive stop/support and rounded soft pads.
 
 ## Electrical interface reservation
 
@@ -62,4 +72,4 @@ The arm base, linkage and motor placement remain design studies until actual sto
 
 ## Editable study model
 
-[Original arm-only Blender concept](../mechanical/arm/original-arm-study.blend) and [model scope](../mechanical/arm/original-arm-study.json). The 16-object scene is independent of the third-party car and component geometry. It illustrates the detachable base, links, pivot housings and rounded gripping fingers; it is not dimensionally finalized, a printable linkage kit, or a tested robotic arm.
+[Original arm-only Blender concept](../mechanical/arm/original-arm-study.blend) and [model scope](../mechanical/arm/original-arm-study.json). The 21-mesh-object scene is independent of the third-party car and component geometry. It illustrates the detachable base, links, pivot housings and rounded gripping fingers; it is not dimensionally finalized, a printable linkage kit, or a tested robotic arm.

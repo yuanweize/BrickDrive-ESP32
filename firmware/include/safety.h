@@ -11,6 +11,7 @@ struct Safety {
  void resetSession(){stop();seen=false;seq=0;}
  void conditions(bool r,bool f){ready=r; fault=f; if(!r||f)stop();}
  bool accept(Command c,uint32_t now){
+  if(armed&&uint32_t(now-last)>=TimeoutMs)stop();
   if(c.throttle < -100 || c.throttle > 100 || c.steer < -100 || c.steer > 100) return false;
   if(seen && c.seq<=seq) return false;
   seen=true;seq=c.seq;
