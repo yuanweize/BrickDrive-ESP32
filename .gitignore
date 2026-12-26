@@ -1,0 +1,14 @@
+.pio/
+.venv/
+__pycache__/
+*.pyc
+*.blend1
+.DS_Store
+*.local.h
+secrets.h
+.env
+node_modules/
+build/
+firmware/.pio/
+firmware/include/config.local.h
+firmware/include/web_embedded.h

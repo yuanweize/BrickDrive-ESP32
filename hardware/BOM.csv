@@ -1,0 +1,10 @@
+id,qty,part,taobao_search,low_cny,high_cny,acceptance,source
+M1,1,Buggy 5292 geometry brushed motor,积木 Buggy 高速马达 5292 PF 十字轴 CaDA,34,55,Verify actual voltage current mechanical dimensions and gear output,https://www.taouq.com/id-nJrvJByDhMt3jXQV86DCkmVs0tP-0Rakk7FBXmW28Y6CG/
+M2,1,EMAX ES08MD II metal gear digital servo,EMAX ES08MD II 金属齿 数码舵机 13g 三线,30,55,Standard PWM not continuous rotation and includes horn,https://shop.emaxmodel.com/products/emax-es08md-13g-mini-metal-digital-servo-for-rc-model
+U1,1,Freenove ESP32-S3 WROOM camera N8R8 or N16R8 OV2640,ESP32-S3 WROOM N8R8 N16R8 OV2640 Freenove 摄像头开发板,25,45,Exact Freenove pinout and PSRAM with camera connector and OV2640,https://docs.freenove.com/projects/fnk0082/en/latest/fnk0082/codes/C/Preface.html#cam-pin
+U2,1,DRV8874 PH EN current regulated driver module,DRV8874 6A 电机驱动模块 PH EN SLEEP FAULT VREF IPROPI,20,45,6A peak only; documented thermal capacity and accessible mode current regulation sleep fault,https://www.ti.com/product/DRV8874
+U3,1,5V 3A UBEC regulator,2S 7.4V UBEC 5V 3A 舵机 稳压模块,10,20,Verify transient output and input range down to 6.6V; no USB backfeed,
+BAT,1,Factory protected 2S 1000-1500mAh pack,2S 7.4V 1000mAh 1500mAh 锂电 成品保护 平衡接口,40,65,Document per-cell protection and continuous current at least 4-5A; verify size actual load and connector,
+CHG,1,Matched 2S balance charger,2S 7.4V 8.4V 平衡充电器,28,40,Exact pack chemistry and connector; charge externally,
+G1,7,Technic route mechanical pieces,18677 44294 32126 60483 94925 各1 61184 两个,8,20,Public Buggy route list only; independent servo linkage may need additional hardware,https://bricksrc.com/products/instructions-motorize-lego-42204-fast-and-furious-toyota-supra-mk4buggy-motor-driving
+A1,1,Mounts and harness kit,舵机摇臂 连杆 插销 3D打印支架 XT30 开关 保险丝 电阻 电容 线材,10,25,Verify dimensions and wire/circuit ratings; removable tray coupon not final exact fit,

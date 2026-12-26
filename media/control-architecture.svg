@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="BrickDrive controller architecture">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#6bd6f3"/></marker><marker id="power" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#ff9e4b"/></marker></defs>
+<rect width="1200" height="640" rx="24" fill="#0c1725"/>
+<g font-family="system-ui,sans-serif">
+<text x="50" y="58" fill="#ff9e4b" font-size="21" font-weight="bold" letter-spacing="3">BRICKDRIVE / SYSTEM ARCHITECTURE</text>
+<text x="50" y="105" fill="#f3f8fc" font-size="39" font-weight="bold">One controller. Drive, steer and see.</text>
+<text x="50" y="138" fill="#a5becf" font-size="19">Local wireless control · separate signal and power paths</text>
+<g fill="#142a3b" stroke="#38556b" stroke-width="2">
+<rect x="50" y="191" width="230" height="136" rx="16"/><rect x="360" y="191" width="265" height="136" rx="16"/><rect x="705" y="173" width="215" height="86" rx="15"/><rect x="950" y="173" width="200" height="86" rx="15"/><rect x="950" y="293" width="200" height="86" rx="15"/><rect x="360" y="371" width="265" height="80" rx="15"/><rect x="50" y="492" width="230" height="88" rx="15"/><rect x="360" y="492" width="265" height="88" rx="15"/>
+</g>
+<g font-size="23" font-weight="bold" fill="#f3f8fc"><text x="70" y="231">Phone</text><text x="380" y="231">ESP32-S3</text><text x="726" y="210">DRV8874</text><text x="970" y="210">Buggy motor</text><text x="970" y="330">Digital servo</text><text x="380" y="407">OV2640 FPV</text><text x="70" y="530">Protected 2S</text><text x="380" y="530">5V 3A UBEC</text></g>
+<g font-size="17" fill="#afc7d7"><text x="70" y="265">Touch controls + video</text><text x="70" y="290">Direct local Wi-Fi</text><text x="380" y="265">Independent actuator task</text><text x="380" y="290">Fail-safe + local web UI</text><text x="726" y="237">PH/EN · current limit</text><text x="970" y="237">Rear drive</text><text x="970" y="357">50 Hz pulse</text><text x="380" y="434">Separate camera task</text><text x="70" y="557">Fuse / switch</text><text x="380" y="557">Logic + RC servo</text></g>
+<g fill="none" stroke="#6bd6f3" stroke-width="3" marker-end="url(#arrow)"><path d="M280 250H360"/><path d="M360 278H280"/><path d="M625 222H705"/><path d="M920 216H950"/><path d="M625 310H665V336H950"/><path d="M493 371V327"/></g>
+<g fill="none" stroke="#ff9e4b" stroke-width="3" marker-end="url(#power)"><path d="M280 536H360"/><path d="M280 560H305V598H690V240H705"/><path d="M625 557H1050V379"/><path d="M350 536H330V315H360"/><path d="M625 510H640V425H625"/></g>
+<text x="292" y="237" fill="#6bd6f3" font-size="15">Wi-Fi</text>
+<text x="50" y="615" fill="#a5becf" font-size="17">Cyan: control / video   ·   Orange: power   ·   actual carrier and electrical ratings require verification</text>
+</g></svg>

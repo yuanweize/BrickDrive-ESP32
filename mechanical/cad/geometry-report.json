@@ -1,0 +1,115 @@
+{
+  "component_AABB_intersections": [],
+  "scope": "concept, unmeasured reference layout, not original set CAD",
+  "version": "4.3.2",
+  "vehicle_envelope_mm": [
+    300,
+    130,
+    80
+  ],
+  "component_envelopes": [
+    {
+      "name": "Single Buggy motor candidate envelope",
+      "loc": [
+        -62,
+        0,
+        45
+      ],
+      "dim": [
+        86,
+        44,
+        40
+      ]
+    },
+    {
+      "name": "EMAX ES08MD II body envelope",
+      "loc": [
+        69,
+        12,
+        43
+      ],
+      "dim": [
+        23,
+        11.5,
+        24
+      ]
+    },
+    {
+      "name": "Protected 2S 1000mAh pack candidate envelope",
+      "loc": [
+        20,
+        -30,
+        29
+      ],
+      "dim": [
+        70,
+        28,
+        20
+      ]
+    },
+    {
+      "name": "Freenove ESP32-S3 WROOM camera board clearance envelope",
+      "loc": [
+        112,
+        0,
+        55
+      ],
+      "dim": [
+        18,
+        65,
+        30
+      ]
+    },
+    {
+      "name": "DRV8874 module candidate envelope",
+      "loc": [
+        -55,
+        35,
+        43
+      ],
+      "dim": [
+        22,
+        20,
+        10
+      ]
+    },
+    {
+      "name": "5V 3A regulator candidate envelope",
+      "loc": [
+        15,
+        29,
+        30
+      ],
+      "dim": [
+        30,
+        22,
+        10
+      ]
+    }
+  ],
+  "reference_wheelbase_mm": 192,
+  "strap_tray_mm": [
+    64,
+    40,
+    4
+  ],
+  "pin_grid_mm": 8,
+  "nominal_hole_mm": 4.8,
+  "tray_nonmanifold_edges": 0,
+  "servo_coupon_mm": [
+    48,
+    32,
+    4
+  ],
+  "servo_body_aperture_mm": [
+    24.5,
+    12.5
+  ],
+  "servo_ear_slots_mm": [
+    6,
+    3.2
+  ],
+  "servo_coupon_nonmanifold_edges": 0,
+  "assembly_objects": 41,
+  "stl_triangles": 2878
+}
