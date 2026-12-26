@@ -17,3 +17,18 @@ Independent [original 9V motor measurements](https://www.philohome.com/motors/mo
 The [Pololu DRV8874 carrier](https://www.pololu.com/product/4035) has 2.1A continuous capability in its open-air tests; the silicon's 6A peak is not continuous. The default 4.4A current limit corresponds to 5V SLEEP supply on that carrier and is reduced proportionally with 3.3V. Other boards may differ. Purchase only after obtaining exact motor current/voltage and actual driver current/thermal rating. If measured motor continuous current exceeds driver capability, choose one appropriately rated higher-current module before buying the final parts; do not buy both. A [DRV8263H carrier](https://www.pololu.com/product/5238) is documented at 3.5A continuous, but is substantially more expensive and needs reviewed pinout/current limit, not a drop-in substitution. No motor or physical run has been verified.
 
 The standard digital three-wire EMAX servo allows continuously variable command pulses rather than PF discrete positions; the linkage needs fitting and endpoint calibration. It is not a wheel-angle sensor.
+
+## Digital geometry import results
+
+A private Blender reconstruction of the downloaded assembly used the embedded Studio polygons and 28 supplemental official LDraw primitive definitions (CC BY 4.0, credited in private attribution). All 810 recursively placed parts rendered, 168 mesh/color combinations, zero unresolved recursive references. The assembly's own redistribution terms are not verified; no assembly/render/derived file is included here. Decorative stickers are not fully represented.
+
+| Measured from the third-party CAD | Value |
+|---|---:|
+| Length / width / height, including protrusions | 297.624 / 135.753 / 90.599 mm |
+| Axle centre separation | 160 mm |
+| Front / rear wheel centre track | 104 / 96 mm |
+| Front / rear CAD tire diameter | 43.6 / 43.2 mm |
+
+A conservative part-envelope scan of the still-stock chassis found at least 41 overlapping part bounding boxes for the tested rear Buggy-motor placements, 7 for the candidate 2S battery and 3 for the steering servo. A camera-board envelope at the upper windshield area cleared tested part bounding boxes but the line of sight, attachment and wiring are not established. These are bounding-box results, not exact solid collisions. A motor mount/drivetrain rearrangement is necessary, rather than simply placing a motor in a nonexistent empty bay. Use the matched [BricksRC single Buggy route](https://bricksrc.com/products/instructions-motorize-lego-42204-fast-and-furious-toyota-supra-mk4buggy-motor-driving) or develop an independently measured drivetrain layout before finalizing parts. No claim is made that the seven additional Technic parts suffice for the standard RC servo and camera mounting.
+
+The firmware compilation retry again stopped at official PlatformIO S3 Xtensa/Arduino dependency downloads (timeout/403). Review of the exact official Arduino 2.0.17 camera, WebServer and LEDC interfaces confirms the intended API/pin-timer assignments, not a successful target build. Local native and HTTP checks passed again.

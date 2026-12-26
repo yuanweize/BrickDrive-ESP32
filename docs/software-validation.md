@@ -11,3 +11,5 @@
 | Physical hardware | NOT TESTED: commissioning lock mandatory; actual motor/servo current, polarity, ADC calibration, stopping distance, thermal performance, camera latency/FPS unmeasured. |
 
 `docs/preview.webp` is a real screenshot of running simulator interface, including an original SVG demo camera frame. It is not a physical-car capture or CAD render. Reproduce tests using [SOFTWARE.md](SOFTWARE.md).
+
+**2026-12-26 recheck:** integrated native safety/GPIO and loopback HTTP checks passed. Exact Arduino 2.0.17 official source confirms the reviewed camera configuration members and WebServer/LEDC calls. New target build attempts were blocked before compilation by S3 Xtensa and Arduino package downloads timing out or returning HTTP 403. No binary exists.

@@ -47,7 +47,7 @@ Use the exact module variants and follow the [wiring](hardware/WIRING.md) and [c
 - [Strap tray STL](mechanical/cad/strap-tray-mm.stl), [servo fit coupon STL](mechanical/cad/servo-fit-coupon-mm.stl), [parametric generator](mechanical/cad/generate.py), [geometry report](mechanical/cad/geometry-report.json)
 - [Mechanical measurements & install](mechanical/docs/MECHANICAL.md), [procurement table](hardware/BOM.csv), [protocol and software](docs/SOFTWARE.md)
 
-The included original CAD is only an independent component packaging study; it is not the 42204 car. Use the linked Studio assembly for detailed set geometry. See [model reference and procurement review](docs/MODEL-REFERENCE.md). Seven additional Technic parts follow the public single-Buggy route; the independent RC servo mount and linkage require measuring actual geometry.
+The included original CAD is only an independent component packaging study; it is not the 42204 car. Private import resolved 810 part placements, a 160 mm wheelbase, and evidence that the full stock rear chassis needs rearrangement for the Buggy motor. Use the linked Studio assembly for detailed set geometry. See [model reference and procurement review](docs/MODEL-REFERENCE.md). Seven additional Technic parts follow the public single-Buggy route; the independent RC servo mount and linkage require measuring actual geometry.
 
 ## Verification
 

@@ -47,7 +47,7 @@ pio run -d firmware
 - [束带托架](mechanical/cad/strap-tray-mm.stl)、[舵机试装板](mechanical/cad/servo-fit-coupon-mm.stl)、[参数化生成器](mechanical/cad/generate.py)
 - [七件机械零件及安装说明](mechanical/docs/MECHANICAL.zh-CN.md)、[淘宝采购参考](hardware/BOM.zh-CN.md)、[源码及协议](docs/SOFTWARE.md)
 
-本仓库内原创三维文件只是电控组件布局研究，不是 42204 原车。详细几何请使用上述 Studio 模型，参见[模型来源与采购复核](docs/MODEL-REFERENCE.md)。七件零件来自同型号公开 Buggy 改造清单；独立三线舵机需测量连杆与支架。保留原始零件，尽量不剪、不钻、不胶粘。
+本仓库内原创三维文件只是电控组件布局研究，不是 42204 原车。已导入 810 个零件，数字模型轴距 160 mm；实际改装空间并非空旷，需要重排后桥，不能把高速电机直接塞进去。详细几何请使用上述 Studio 模型，参见[模型来源与采购复核](docs/MODEL-REFERENCE.md)。七件零件来自同型号公开 Buggy 改造清单；独立三线舵机需测量连杆与支架。保留原始零件，尽量不剪、不钻、不胶粘。
 
 ## 验证
 
