@@ -59,3 +59,7 @@ The arm base, linkage and motor placement remain design studies until actual sto
 ## 中文摘要
 
 只预留一套扩展接口，现有遥控车无需增加第二块主控。可拆卸机械臂推荐底座旋转、肩、肘、夹爪四个小舵机，通过 PCA9685 扩展，独立 5V 舵机供电。目标仅为抓取 10–30 克小积木等轻物，车辆停稳才允许抓取；重心、安装、夹持、供电以及失联保护需实机验证。现阶段只准备架构及预留，不购买、不默认为已实现。具体引脚见上表。
+
+## Editable study model
+
+[Original arm-only Blender concept](../mechanical/arm/original-arm-study.blend) and [model scope](../mechanical/arm/original-arm-study.json). The 16-object scene is independent of the third-party car and component geometry. It illustrates the detachable base, links, pivot housings and rounded gripping fingers; it is not dimensionally finalized, a printable linkage kit, or a tested robotic arm.
