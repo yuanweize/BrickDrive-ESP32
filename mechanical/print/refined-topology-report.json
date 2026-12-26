@@ -1,0 +1,188 @@
+[
+  {
+    "file": "servo-arch.stl",
+    "triangles": 1532,
+    "unique_vertices": 758,
+    "bounds_mm": [
+      [
+        11.115,
+        -23.0,
+        25.8
+      ],
+      [
+        43.35,
+        9.9,
+        54.0
+      ]
+    ],
+    "extent_mm": [
+      32.235,
+      32.9,
+      28.2
+    ],
+    "watertight": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflicts": 0,
+    "connected_components": 1,
+    "degenerate_faces": 0,
+    "smallest_triangle_area_mm2": 0.0026427259999998245,
+    "signed_volume_mm3": 3222.862699712418,
+    "pass_topology": true
+  },
+  {
+    "file": "battery-keeper--1.stl",
+    "triangles": 272,
+    "unique_vertices": 136,
+    "bounds_mm": [
+      [
+        60.5,
+        -22.5,
+        56.5
+      ],
+      [
+        67.5,
+        -10.5,
+        58.3
+      ]
+    ],
+    "extent_mm": [
+      7.0,
+      12.0,
+      1.8
+    ],
+    "watertight": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflicts": 0,
+    "connected_components": 1,
+    "degenerate_faces": 0,
+    "smallest_triangle_area_mm2": 0.09710282642641947,
+    "signed_volume_mm3": 144.36868658398177,
+    "pass_topology": true
+  },
+  {
+    "file": "battery-keeper-1.stl",
+    "triangles": 272,
+    "unique_vertices": 136,
+    "bounds_mm": [
+      [
+        60.5,
+        10.5,
+        56.5
+      ],
+      [
+        67.5,
+        22.5,
+        58.3
+      ]
+    ],
+    "extent_mm": [
+      7.0,
+      12.0,
+      1.8
+    ],
+    "watertight": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflicts": 0,
+    "connected_components": 1,
+    "degenerate_faces": 0,
+    "smallest_triangle_area_mm2": 0.09710282642641947,
+    "signed_volume_mm3": 144.36868658401963,
+    "pass_topology": true
+  },
+  {
+    "file": "battery-rail--1.stl",
+    "triangles": 2156,
+    "unique_vertices": 1080,
+    "bounds_mm": [
+      [
+        55.565,
+        -24.0,
+        40.3
+      ],
+      [
+        103.25,
+        -11.0,
+        56.5
+      ]
+    ],
+    "extent_mm": [
+      47.685,
+      13.0,
+      16.2
+    ],
+    "watertight": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflicts": 0,
+    "connected_components": 1,
+    "degenerate_faces": 0,
+    "smallest_triangle_area_mm2": 0.0002979199999998569,
+    "signed_volume_mm3": 2808.091392865005,
+    "pass_topology": true
+  },
+  {
+    "file": "battery-rail-1.stl",
+    "triangles": 2156,
+    "unique_vertices": 1080,
+    "bounds_mm": [
+      [
+        55.565,
+        11.0,
+        40.3
+      ],
+      [
+        103.25,
+        24.0,
+        56.5
+      ]
+    ],
+    "extent_mm": [
+      47.685,
+      13.0,
+      16.2
+    ],
+    "watertight": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflicts": 0,
+    "connected_components": 1,
+    "degenerate_faces": 0,
+    "smallest_triangle_area_mm2": 0.0002979199999998569,
+    "signed_volume_mm3": 2808.091392864902,
+    "pass_topology": true
+  },
+  {
+    "file": "motor-cradle-v4-mm.stl",
+    "triangles": 1720,
+    "unique_vertices": 844,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      [
+        54.5,
+        47.7,
+        15.7
+      ]
+    ],
+    "extent_mm": [
+      54.5,
+      47.7,
+      15.7
+    ],
+    "watertight": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflicts": 0,
+    "connected_components": 1,
+    "degenerate_faces": 0,
+    "smallest_triangle_area_mm2": 0.001035944831528468,
+    "signed_volume_mm3": 6665.506306530064,
+    "pass_topology": true
+  }
+]

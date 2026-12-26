@@ -1,0 +1,874 @@
+[
+  {
+    "x": 26.5,
+    "angle": 0,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.565
+  },
+  {
+    "x": 26.5,
+    "angle": 45,
+    "stock": {
+      "pairs": 135,
+      "parts": [
+        "0000 64179.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": -0.565
+  },
+  {
+    "x": 26.5,
+    "angle": 90,
+    "stock": {
+      "pairs": 1471,
+      "parts": [
+        "0000 64179.dat",
+        "0008 4519.dat",
+        "0010 26287.dat",
+        "0011 4519.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": -0.565
+  },
+  {
+    "x": 26.5,
+    "angle": 135,
+    "stock": {
+      "pairs": 141,
+      "parts": [
+        "0000 64179.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": -0.565
+  },
+  {
+    "x": 26.5,
+    "angle": 180,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.565
+  },
+  {
+    "x": 26.5,
+    "angle": 225,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.565
+  },
+  {
+    "x": 26.5,
+    "angle": 270,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.565
+  },
+  {
+    "x": 26.5,
+    "angle": 315,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.565
+  },
+  {
+    "x": 26.8,
+    "angle": 0,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.265
+  },
+  {
+    "x": 26.8,
+    "angle": 45,
+    "stock": {
+      "pairs": 137,
+      "parts": [
+        "0000 64179.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": -0.265
+  },
+  {
+    "x": 26.8,
+    "angle": 90,
+    "stock": {
+      "pairs": 1434,
+      "parts": [
+        "0000 64179.dat",
+        "0008 4519.dat",
+        "0010 26287.dat",
+        "0011 4519.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": -0.265
+  },
+  {
+    "x": 26.8,
+    "angle": 135,
+    "stock": {
+      "pairs": 138,
+      "parts": [
+        "0000 64179.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": -0.265
+  },
+  {
+    "x": 26.8,
+    "angle": 180,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.265
+  },
+  {
+    "x": 26.8,
+    "angle": 225,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.265
+  },
+  {
+    "x": 26.8,
+    "angle": 270,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.265
+  },
+  {
+    "x": 26.8,
+    "angle": 315,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.265
+  },
+  {
+    "x": 27,
+    "angle": 0,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.065
+  },
+  {
+    "x": 27,
+    "angle": 45,
+    "stock": {
+      "pairs": 126,
+      "parts": [
+        "0000 64179.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": -0.065
+  },
+  {
+    "x": 27,
+    "angle": 90,
+    "stock": {
+      "pairs": 1430,
+      "parts": [
+        "0000 64179.dat",
+        "0008 4519.dat",
+        "0010 26287.dat",
+        "0011 4519.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": -0.065
+  },
+  {
+    "x": 27,
+    "angle": 135,
+    "stock": {
+      "pairs": 133,
+      "parts": [
+        "0000 64179.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": -0.065
+  },
+  {
+    "x": 27,
+    "angle": 180,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.065
+  },
+  {
+    "x": 27,
+    "angle": 225,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.065
+  },
+  {
+    "x": 27,
+    "angle": 270,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.065
+  },
+  {
+    "x": 27,
+    "angle": 315,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": -0.065
+  },
+  {
+    "x": 27.1,
+    "angle": 0,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": 0.035
+  },
+  {
+    "x": 27.1,
+    "angle": 45,
+    "stock": {
+      "pairs": 126,
+      "parts": [
+        "0000 64179.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.035
+  },
+  {
+    "x": 27.1,
+    "angle": 90,
+    "stock": {
+      "pairs": 1432,
+      "parts": [
+        "0000 64179.dat",
+        "0008 4519.dat",
+        "0010 26287.dat",
+        "0011 4519.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.035
+  },
+  {
+    "x": 27.1,
+    "angle": 135,
+    "stock": {
+      "pairs": 129,
+      "parts": [
+        "0000 64179.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.035
+  },
+  {
+    "x": 27.1,
+    "angle": 180,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": 0.035
+  },
+  {
+    "x": 27.1,
+    "angle": 225,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": 0.035
+  },
+  {
+    "x": 27.1,
+    "angle": 270,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": 0.035
+  },
+  {
+    "x": 27.1,
+    "angle": 315,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": 0.035
+  },
+  {
+    "x": 27.2,
+    "angle": 0,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": 0.135
+  },
+  {
+    "x": 27.2,
+    "angle": 45,
+    "stock": {
+      "pairs": 121,
+      "parts": [
+        "0000 64179.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.135
+  },
+  {
+    "x": 27.2,
+    "angle": 90,
+    "stock": {
+      "pairs": 1416,
+      "parts": [
+        "0000 64179.dat",
+        "0008 4519.dat",
+        "0010 26287.dat",
+        "0011 4519.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.135
+  },
+  {
+    "x": 27.2,
+    "angle": 135,
+    "stock": {
+      "pairs": 125,
+      "parts": [
+        "0000 64179.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.135
+  },
+  {
+    "x": 27.2,
+    "angle": 180,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": 0.135
+  },
+  {
+    "x": 27.2,
+    "angle": 225,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": 0.135
+  },
+  {
+    "x": 27.2,
+    "angle": 270,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": 0.135
+  },
+  {
+    "x": 27.2,
+    "angle": 315,
+    "stock": {
+      "pairs": 0,
+      "parts": []
+    },
+    "gap_to_2L_axle_mm": 0.135
+  },
+  {
+    "x": 27.3,
+    "angle": 0,
+    "stock": {
+      "pairs": 14,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.235
+  },
+  {
+    "x": 27.3,
+    "angle": 45,
+    "stock": {
+      "pairs": 141,
+      "parts": [
+        "0000 64179.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.235
+  },
+  {
+    "x": 27.3,
+    "angle": 90,
+    "stock": {
+      "pairs": 1426,
+      "parts": [
+        "0000 64179.dat",
+        "0008 4519.dat",
+        "0010 26287.dat",
+        "0011 4519.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.235
+  },
+  {
+    "x": 27.3,
+    "angle": 135,
+    "stock": {
+      "pairs": 144,
+      "parts": [
+        "0000 64179.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.235
+  },
+  {
+    "x": 27.3,
+    "angle": 180,
+    "stock": {
+      "pairs": 14,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.235
+  },
+  {
+    "x": 27.3,
+    "angle": 225,
+    "stock": {
+      "pairs": 17,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.235
+  },
+  {
+    "x": 27.3,
+    "angle": 270,
+    "stock": {
+      "pairs": 14,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.235
+  },
+  {
+    "x": 27.3,
+    "angle": 315,
+    "stock": {
+      "pairs": 18,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.235
+  },
+  {
+    "x": 27.4,
+    "angle": 0,
+    "stock": {
+      "pairs": 20,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.335
+  },
+  {
+    "x": 27.4,
+    "angle": 45,
+    "stock": {
+      "pairs": 150,
+      "parts": [
+        "0000 64179.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.335
+  },
+  {
+    "x": 27.4,
+    "angle": 90,
+    "stock": {
+      "pairs": 1430,
+      "parts": [
+        "0000 64179.dat",
+        "0008 4519.dat",
+        "0010 26287.dat",
+        "0011 4519.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.335
+  },
+  {
+    "x": 27.4,
+    "angle": 135,
+    "stock": {
+      "pairs": 153,
+      "parts": [
+        "0000 64179.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.335
+  },
+  {
+    "x": 27.4,
+    "angle": 180,
+    "stock": {
+      "pairs": 20,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.335
+  },
+  {
+    "x": 27.4,
+    "angle": 225,
+    "stock": {
+      "pairs": 26,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.335
+  },
+  {
+    "x": 27.4,
+    "angle": 270,
+    "stock": {
+      "pairs": 22,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.335
+  },
+  {
+    "x": 27.4,
+    "angle": 315,
+    "stock": {
+      "pairs": 27,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.335
+  },
+  {
+    "x": 27.5,
+    "angle": 0,
+    "stock": {
+      "pairs": 24,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.435
+  },
+  {
+    "x": 27.5,
+    "angle": 45,
+    "stock": {
+      "pairs": 150,
+      "parts": [
+        "0000 64179.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.435
+  },
+  {
+    "x": 27.5,
+    "angle": 90,
+    "stock": {
+      "pairs": 1404,
+      "parts": [
+        "0000 64179.dat",
+        "0008 4519.dat",
+        "0010 26287.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.435
+  },
+  {
+    "x": 27.5,
+    "angle": 135,
+    "stock": {
+      "pairs": 155,
+      "parts": [
+        "0000 64179.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.435
+  },
+  {
+    "x": 27.5,
+    "angle": 180,
+    "stock": {
+      "pairs": 24,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.435
+  },
+  {
+    "x": 27.5,
+    "angle": 225,
+    "stock": {
+      "pairs": 28,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.435
+  },
+  {
+    "x": 27.5,
+    "angle": 270,
+    "stock": {
+      "pairs": 22,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.435
+  },
+  {
+    "x": 27.5,
+    "angle": 315,
+    "stock": {
+      "pairs": 29,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.435
+  },
+  {
+    "x": 27.8,
+    "angle": 0,
+    "stock": {
+      "pairs": 32,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.735
+  },
+  {
+    "x": 27.8,
+    "angle": 45,
+    "stock": {
+      "pairs": 157,
+      "parts": [
+        "0000 64179.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.735
+  },
+  {
+    "x": 27.8,
+    "angle": 90,
+    "stock": {
+      "pairs": 1416,
+      "parts": [
+        "0000 64179.dat",
+        "0008 4519.dat",
+        "0010 26287.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.735
+  },
+  {
+    "x": 27.8,
+    "angle": 135,
+    "stock": {
+      "pairs": 162,
+      "parts": [
+        "0000 64179.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.735
+  },
+  {
+    "x": 27.8,
+    "angle": 180,
+    "stock": {
+      "pairs": 34,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.735
+  },
+  {
+    "x": 27.8,
+    "angle": 225,
+    "stock": {
+      "pairs": 37,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.735
+  },
+  {
+    "x": 27.8,
+    "angle": 270,
+    "stock": {
+      "pairs": 30,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.735
+  },
+  {
+    "x": 27.8,
+    "angle": 315,
+    "stock": {
+      "pairs": 38,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.735
+  },
+  {
+    "x": 28.0,
+    "angle": 0,
+    "stock": {
+      "pairs": 38,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.935
+  },
+  {
+    "x": 28.0,
+    "angle": 45,
+    "stock": {
+      "pairs": 163,
+      "parts": [
+        "0000 64179.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.935
+  },
+  {
+    "x": 28.0,
+    "angle": 90,
+    "stock": {
+      "pairs": 1424,
+      "parts": [
+        "0000 64179.dat",
+        "0008 4519.dat",
+        "0010 26287.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.935
+  },
+  {
+    "x": 28.0,
+    "angle": 135,
+    "stock": {
+      "pairs": 172,
+      "parts": [
+        "0000 64179.dat",
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.935
+  },
+  {
+    "x": 28.0,
+    "angle": 180,
+    "stock": {
+      "pairs": 38,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.935
+  },
+  {
+    "x": 28.0,
+    "angle": 225,
+    "stock": {
+      "pairs": 45,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.935
+  },
+  {
+    "x": 28.0,
+    "angle": 270,
+    "stock": {
+      "pairs": 38,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.935
+  },
+  {
+    "x": 28.0,
+    "angle": 315,
+    "stock": {
+      "pairs": 46,
+      "parts": [
+        "0564 3958.dat"
+      ]
+    },
+    "gap_to_2L_axle_mm": 0.935
+  }
+]

@@ -1,0 +1,720 @@
+{
+  "stock_crossings": {
+    "servo": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          26.0,
+          -23.6,
+          31.99
+        ],
+        [
+          53.8,
+          9.5,
+          43.55
+        ]
+      ]
+    },
+    "motor_cradle": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          -92.935,
+          -28.2,
+          6.2
+        ],
+        [
+          -38.435,
+          19.5,
+          21.9
+        ]
+      ]
+    },
+    "servo_mount": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          11.115,
+          -23.0,
+          25.8
+        ],
+        [
+          43.35,
+          9.9,
+          54.0
+        ]
+      ]
+    },
+    "battery_cage": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          55.565,
+          -24.0,
+          40.3
+        ],
+        [
+          103.25,
+          24.0,
+          58.3
+        ]
+      ]
+    },
+    "battery": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          58.5,
+          -11.5,
+          42.5
+        ],
+        [
+          117.5,
+          11.5,
+          55.5
+        ]
+      ]
+    },
+    "PCM": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          57.25,
+          -9.0,
+          56.5
+        ],
+        [
+          100.75,
+          7.0,
+          59.5
+        ]
+      ]
+    },
+    "horn_sweep": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          27.5,
+          -12.3,
+          25.5
+        ],
+        [
+          30.5,
+          12.3,
+          50.1
+        ]
+      ]
+    },
+    "axle": {
+      "stock": {
+        "pairs": 1044,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "bbox": [
+        [
+          11.065,
+          -2.397,
+          35.403
+        ],
+        [
+          27.065,
+          2.397,
+          40.197
+        ]
+      ]
+    },
+    "servo_pins": {
+      "stock": {
+        "pairs": 1492,
+        "parts": [
+          "0100 32316.dat"
+        ]
+      },
+      "bbox": [
+        [
+          11.065,
+          -3.201,
+          26.68
+        ],
+        [
+          27.065,
+          3.201,
+          48.92
+        ]
+      ]
+    },
+    "servo_screws": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          36.55,
+          -22.7,
+          35.95
+        ],
+        [
+          42.85,
+          8.6,
+          39.65
+        ]
+      ]
+    },
+    "battery_screws": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          62.15,
+          -18.35,
+          53.5
+        ],
+        [
+          97.85,
+          18.35,
+          59.4
+        ]
+      ]
+    },
+    "camera": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          -39.875,
+          -32.4,
+          62.0
+        ],
+        [
+          -24.125,
+          32.4,
+          88.0
+        ]
+      ]
+    },
+    "driver": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          2.38,
+          -7.89,
+          55.646
+        ],
+        [
+          17.62,
+          9.89,
+          62.354
+        ]
+      ]
+    },
+    "regulator": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          54.0,
+          -8.5,
+          61.3
+        ],
+        [
+          86.0,
+          10.5,
+          68.7
+        ]
+      ]
+    },
+    "motor": {
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "bbox": [
+        [
+          -86.935,
+          -11.6,
+          10.199
+        ],
+        [
+          -38.935,
+          12.0,
+          33.399
+        ]
+      ]
+    }
+  },
+  "pair_crossings": {
+    "servo__motor_cradle": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__servo_mount": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__battery_cage": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__battery": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__PCM": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__horn_sweep": {
+      "pairs": 258,
+      "parts": [
+        "Conservative full horn sweep"
+      ]
+    },
+    "servo__axle": {
+      "pairs": 132,
+      "parts": [
+        "Candidate retained steering 2L axle"
+      ]
+    },
+    "servo__servo_pins": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__servo_screws": {
+      "pairs": 84,
+      "parts": [
+        "M2 screw head allowance.001"
+      ]
+    },
+    "servo__battery_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__camera": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__servo_mount": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__battery_cage": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__battery": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__PCM": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__horn_sweep": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__axle": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__servo_pins": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__servo_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__battery_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__camera": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "motor_cradle__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_mount__battery_cage": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_mount__battery": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_mount__PCM": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_mount__horn_sweep": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_mount__axle": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_mount__servo_pins": {
+      "pairs": 1485,
+      "parts": [
+        "Actual 2L pin fit candidate",
+        "Actual 2L pin fit candidate.001"
+      ]
+    },
+    "servo_mount__servo_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_mount__battery_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_mount__camera": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_mount__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_mount__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_mount__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_cage__battery": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_cage__PCM": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_cage__horn_sweep": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_cage__axle": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_cage__servo_pins": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_cage__servo_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_cage__battery_screws": {
+      "pairs": 2640,
+      "parts": [
+        "M2 battery keeper screw envelope",
+        "M2 battery keeper screw envelope.001",
+        "M2 battery keeper screw envelope.002",
+        "M2 battery keeper screw envelope.003",
+        "M2 battery keeper head envelope",
+        "M2 battery keeper head envelope.001",
+        "M2 battery keeper head envelope.002",
+        "M2 battery keeper head envelope.003"
+      ]
+    },
+    "battery_cage__camera": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_cage__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_cage__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_cage__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery__PCM": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery__horn_sweep": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery__axle": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery__servo_pins": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery__servo_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery__battery_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery__camera": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "PCM__horn_sweep": {
+      "pairs": 0,
+      "parts": []
+    },
+    "PCM__axle": {
+      "pairs": 0,
+      "parts": []
+    },
+    "PCM__servo_pins": {
+      "pairs": 0,
+      "parts": []
+    },
+    "PCM__servo_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "PCM__battery_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "PCM__camera": {
+      "pairs": 0,
+      "parts": []
+    },
+    "PCM__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "PCM__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "PCM__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "horn_sweep__axle": {
+      "pairs": 0,
+      "parts": []
+    },
+    "horn_sweep__servo_pins": {
+      "pairs": 0,
+      "parts": []
+    },
+    "horn_sweep__servo_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "horn_sweep__battery_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "horn_sweep__camera": {
+      "pairs": 0,
+      "parts": []
+    },
+    "horn_sweep__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "horn_sweep__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "horn_sweep__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "axle__servo_pins": {
+      "pairs": 0,
+      "parts": []
+    },
+    "axle__servo_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "axle__battery_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "axle__camera": {
+      "pairs": 0,
+      "parts": []
+    },
+    "axle__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "axle__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "axle__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_pins__servo_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_pins__battery_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_pins__camera": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_pins__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_pins__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_pins__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_screws__battery_screws": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_screws__camera": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_screws__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_screws__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "servo_screws__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_screws__camera": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_screws__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_screws__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "battery_screws__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "camera__driver": {
+      "pairs": 0,
+      "parts": []
+    },
+    "camera__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "camera__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "driver__regulator": {
+      "pairs": 0,
+      "parts": []
+    },
+    "driver__motor": {
+      "pairs": 0,
+      "parts": []
+    },
+    "regulator__motor": {
+      "pairs": 0,
+      "parts": []
+    }
+  },
+  "note": "Static exact source mesh and original CAD candidates. Intended mating contacts expected for pins, shaft, screws and keeper cap surfaces. No physical load/travel or full horn adapter fastening claim."
+}

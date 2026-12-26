@@ -60,3 +60,7 @@ Coordinate convention from mechanical study: front −X, +Z upward, front axle X
 - 5 V regulator reference: https://www.pololu.com/product/3782
 - Molex Micro-Fit specifications: https://www.molex.com/en-us/products/part-detail/430300001 ; https://www.molex.com/en-us/products/part-detail/430310001 ; https://www.molex.com/en-us/products/part-detail/430250200 ; https://www.molex.com/en-us/products/part-detail/430200200
 - JST XH: https://www.jst.com/products/crimp-style-connectors-wire-to-board-type/xh-connector/
+
+## Latest internal protection and wiring update
+
+The independent [2S protection qualification](PROTECTION-REVIEW.md) replaces the earlier assumption of an already protected pack. Preferred candidate is the 450mAh Gens ace exact reference + documented independent 2S PCM matching the per-cell threshold; supplier confirmation is required. Native 250mm PF motor lead is kept, or custom shortened wire only after physical mock-up and explicit decision. [Refined routing results and negative outlet tests](../mechanical/electronics/refined/README.md) distinguish individual centerline fit from actual flat cable and connector installation. Internal servo design reduces the projection of the earlier roof candidate; revalidate actual wires against final mounting geometry.

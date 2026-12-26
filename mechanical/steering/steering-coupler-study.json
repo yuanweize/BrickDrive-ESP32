@@ -1,0 +1,1118 @@
+{
+  "horn_full_sweep": {
+    "pairs": 0,
+    "parts": []
+  },
+  "axle_sweep": [
+    {
+      "angle": -60,
+      "stock": {
+        "pairs": 865,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": -55,
+      "stock": {
+        "pairs": 887,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": -50,
+      "stock": {
+        "pairs": 881,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": -45,
+      "stock": {
+        "pairs": 892,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": -40,
+      "stock": {
+        "pairs": 866,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": -35,
+      "stock": {
+        "pairs": 731,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": -30,
+      "stock": {
+        "pairs": 892,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": -25,
+      "stock": {
+        "pairs": 891,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": -20,
+      "stock": {
+        "pairs": 829,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": -15,
+      "stock": {
+        "pairs": 867,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": -10,
+      "stock": {
+        "pairs": 889,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": -5,
+      "stock": {
+        "pairs": 862,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 0,
+      "stock": {
+        "pairs": 1044,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 5,
+      "stock": {
+        "pairs": 971,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 10,
+      "stock": {
+        "pairs": 705,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 15,
+      "stock": {
+        "pairs": 1012,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 20,
+      "stock": {
+        "pairs": 1043,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 25,
+      "stock": {
+        "pairs": 841,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 30,
+      "stock": {
+        "pairs": 865,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 35,
+      "stock": {
+        "pairs": 887,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 40,
+      "stock": {
+        "pairs": 877,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 45,
+      "stock": {
+        "pairs": 892,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 50,
+      "stock": {
+        "pairs": 870,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 55,
+      "stock": {
+        "pairs": 739,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    },
+    {
+      "angle": 60,
+      "stock": {
+        "pairs": 896,
+        "parts": [
+          "0100 32316.dat",
+          "0104 59443.dat"
+        ]
+      },
+      "others": []
+    }
+  ],
+  "primitive_trials": [
+    {
+      "name": "front crossbeam",
+      "center": [
+        15.065,
+        -7.5,
+        29.8
+      ],
+      "dims": [
+        7.5,
+        23,
+        8
+      ],
+      "stock": {
+        "pairs": 41,
+        "parts": [
+          "0553 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "front crossbeam",
+      "center": [
+        15.065,
+        7.5,
+        29.8
+      ],
+      "dims": [
+        7.5,
+        23,
+        8
+      ],
+      "stock": {
+        "pairs": 34,
+        "parts": [
+          "0550 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "front crossbeam",
+      "center": [
+        15.065,
+        -7.5,
+        45.8
+      ],
+      "dims": [
+        7.5,
+        23,
+        8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "front crossbeam",
+      "center": [
+        15.065,
+        7.5,
+        45.8
+      ],
+      "dims": [
+        7.5,
+        23,
+        8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "front crossbeam",
+      "center": [
+        17.065,
+        -7.5,
+        29.8
+      ],
+      "dims": [
+        7.5,
+        23,
+        8
+      ],
+      "stock": {
+        "pairs": 157,
+        "parts": [
+          "0100 32316.dat",
+          "0553 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "front crossbeam",
+      "center": [
+        17.065,
+        7.5,
+        29.8
+      ],
+      "dims": [
+        7.5,
+        23,
+        8
+      ],
+      "stock": {
+        "pairs": 153,
+        "parts": [
+          "0100 32316.dat",
+          "0550 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "front crossbeam",
+      "center": [
+        17.065,
+        -7.5,
+        45.8
+      ],
+      "dims": [
+        7.5,
+        23,
+        8
+      ],
+      "stock": {
+        "pairs": 123,
+        "parts": [
+          "0100 32316.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "front crossbeam",
+      "center": [
+        17.065,
+        7.5,
+        45.8
+      ],
+      "dims": [
+        7.5,
+        23,
+        8
+      ],
+      "stock": {
+        "pairs": 123,
+        "parts": [
+          "0100 32316.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        -21,
+        29.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 24,
+        "parts": [
+          "0553 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        -21,
+        37.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 22,
+        "parts": [
+          "0553 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 156,
+        "parts": [
+          "Final EMAX mounting flange.001"
+        ]
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        -21,
+        45.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 22,
+        "parts": [
+          "0553 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        -16,
+        29.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 24,
+        "parts": [
+          "0553 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        -16,
+        37.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 20,
+        "parts": [
+          "0553 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 65,
+        "parts": [
+          "Final EMAX gear cap",
+          "Final EMAX center case"
+        ]
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        -16,
+        45.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 18,
+        "parts": [
+          "0553 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        14,
+        29.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 46,
+        "parts": [
+          "0550 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        14,
+        37.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 43,
+        "parts": [
+          "0550 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 23,
+        "parts": [
+          "rotating horn envelope"
+        ]
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        14,
+        45.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 41,
+        "parts": [
+          "0550 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        16,
+        29.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 26,
+        "parts": [
+          "0550 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        16,
+        37.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 22,
+        "parts": [
+          "0550 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        16,
+        45.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 22,
+        "parts": [
+          "0550 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        19,
+        29.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 26,
+        "parts": [
+          "0550 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        19,
+        37.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 22,
+        "parts": [
+          "0550 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "side strut",
+      "center": [
+        28,
+        19,
+        45.8
+      ],
+      "dims": [
+        28,
+        3.8,
+        3.8
+      ],
+      "stock": {
+        "pairs": 22,
+        "parts": [
+          "0550 24116.dat"
+        ]
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "ear pad",
+      "center": [
+        41.3,
+        -20.85,
+        37.8
+      ],
+      "dims": [
+        3.5,
+        4,
+        7
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "servo": {
+        "pairs": 212,
+        "parts": [
+          "Final EMAX mounting flange.001"
+        ]
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "ear pad",
+      "center": [
+        41.3,
+        7.5,
+        37.8
+      ],
+      "dims": [
+        3.5,
+        4,
+        7
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "servo": {
+        "pairs": 235,
+        "parts": [
+          "Final EMAX mounting flange"
+        ]
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "right return",
+      "center": [
+        40,
+        10.5,
+        29.8
+      ],
+      "dims": [
+        4,
+        9,
+        3.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "right return",
+      "center": [
+        40,
+        10.5,
+        45.8
+      ],
+      "dims": [
+        4,
+        9,
+        3.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    }
+  ],
+  "clear": [
+    {
+      "name": "front crossbeam",
+      "center": [
+        15.065,
+        -7.5,
+        45.8
+      ],
+      "dims": [
+        7.5,
+        23,
+        8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "front crossbeam",
+      "center": [
+        15.065,
+        7.5,
+        45.8
+      ],
+      "dims": [
+        7.5,
+        23,
+        8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "right return",
+      "center": [
+        40,
+        10.5,
+        29.8
+      ],
+      "dims": [
+        4,
+        9,
+        3.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "right return",
+      "center": [
+        40,
+        10.5,
+        45.8
+      ],
+      "dims": [
+        4,
+        9,
+        3.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "servo": {
+        "pairs": 0,
+        "parts": []
+      },
+      "horn": {
+        "pairs": 0,
+        "parts": []
+      }
+    }
+  ],
+  "note": "Conservative supplied horn radius12.3 and thickness3 envelope inferred from primary drawing; actual spline, hole pattern and gear rack movement remain physical gates."
+}

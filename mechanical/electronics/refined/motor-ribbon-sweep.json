@@ -1,0 +1,176 @@
+{
+  "scope": "estimated 7\u00d72.5mm full ribbon surface sweep along thin-core candidate. Sharp polyline, no actual bend radius, variable-roll, connector storage or physical test. Reroute required if all fixed angles cross.",
+  "candidate_points_mm": [
+    [
+      -90.935,
+      0.0,
+      21.8
+    ],
+    [
+      -92.0,
+      0.0,
+      22.0
+    ],
+    [
+      -90.0,
+      -2.0,
+      26.0
+    ],
+    [
+      -90.0,
+      -2.0,
+      36.0
+    ],
+    [
+      -12.0,
+      -4.0,
+      48.0
+    ],
+    [
+      4.0,
+      -10.0,
+      58.0
+    ],
+    [
+      5,
+      -10,
+      58
+    ]
+  ],
+  "roll_sweep": [
+    {
+      "roll_deg": 0,
+      "stock_and_v4_surface_crossing_pairs": 58,
+      "intersecting_stock_parts": [
+        "0134 2391.dat"
+      ],
+      "expanded_motor_crossing_pairs": 0
+    },
+    {
+      "roll_deg": 15,
+      "stock_and_v4_surface_crossing_pairs": 59,
+      "intersecting_stock_parts": [
+        "0134 2391.dat"
+      ],
+      "expanded_motor_crossing_pairs": 8
+    },
+    {
+      "roll_deg": 30,
+      "stock_and_v4_surface_crossing_pairs": 150,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0185 87761.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 120
+    },
+    {
+      "roll_deg": 45,
+      "stock_and_v4_surface_crossing_pairs": 400,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0185 87761.dat",
+        "0186 32062.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 156
+    },
+    {
+      "roll_deg": 60,
+      "stock_and_v4_surface_crossing_pairs": 421,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0185 87761.dat",
+        "0186 32062.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 188
+    },
+    {
+      "roll_deg": 75,
+      "stock_and_v4_surface_crossing_pairs": 439,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0185 87761.dat",
+        "0186 32062.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 200
+    },
+    {
+      "roll_deg": 90,
+      "stock_and_v4_surface_crossing_pairs": 496,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0146 2780.dat",
+        "0185 87761.dat",
+        "0186 32062.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 192
+    },
+    {
+      "roll_deg": 105,
+      "stock_and_v4_surface_crossing_pairs": 519,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0146 2780.dat",
+        "0185 87761.dat",
+        "0186 32062.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 198
+    },
+    {
+      "roll_deg": 120,
+      "stock_and_v4_surface_crossing_pairs": 499,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0146 2780.dat",
+        "0185 87761.dat",
+        "0186 32062.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 196
+    },
+    {
+      "roll_deg": 135,
+      "stock_and_v4_surface_crossing_pairs": 420,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0146 2780.dat",
+        "0185 87761.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 174
+    },
+    {
+      "roll_deg": 150,
+      "stock_and_v4_surface_crossing_pairs": 210,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0146 2780.dat",
+        "0185 87761.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 128
+    },
+    {
+      "roll_deg": 165,
+      "stock_and_v4_surface_crossing_pairs": 85,
+      "intersecting_stock_parts": [
+        "0134 2391.dat"
+      ],
+      "expanded_motor_crossing_pairs": 4
+    }
+  ]
+}

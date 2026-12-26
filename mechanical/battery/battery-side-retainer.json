@@ -1,0 +1,3487 @@
+{
+  "trials": [
+    {
+      "name": "tower",
+      "center": [
+        64,
+        -16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        64,
+        -18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        64,
+        -20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        64,
+        -16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        64,
+        -16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        64,
+        -16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        72,
+        -16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        72,
+        -18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        72,
+        -20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        72,
+        -16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        72,
+        -16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        72,
+        -16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        80,
+        -16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        80,
+        -18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        80,
+        -20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        80,
+        -16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        80,
+        -16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        80,
+        -16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        88,
+        -16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        88,
+        -18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        88,
+        -20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        88,
+        -16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        88,
+        -16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        88,
+        -16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        96,
+        -16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        96,
+        -18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        96,
+        -20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        96,
+        -16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        96,
+        -16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        96,
+        -16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        64,
+        16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        64,
+        18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        64,
+        20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        64,
+        16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        64,
+        16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        64,
+        16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        72,
+        16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        72,
+        18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        72,
+        20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        72,
+        16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        72,
+        16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        72,
+        16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        80,
+        16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        80,
+        18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        80,
+        20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        80,
+        16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        80,
+        16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        80,
+        16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        88,
+        16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        88,
+        18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        88,
+        20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        88,
+        16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        88,
+        16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        88,
+        16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        96,
+        16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        96,
+        18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        96,
+        20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        96,
+        16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        96,
+        16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        96,
+        16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    }
+  ],
+  "clear": [
+    {
+      "name": "tower",
+      "center": [
+        64,
+        -16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        64,
+        -18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        64,
+        -20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        64,
+        -16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        64,
+        -16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        64,
+        -16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        72,
+        -16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        72,
+        -18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        72,
+        -20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        72,
+        -16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        72,
+        -16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        72,
+        -16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        80,
+        -16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        80,
+        -18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        80,
+        -20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        80,
+        -16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        80,
+        -16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        80,
+        -16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        88,
+        -16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        88,
+        -18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        88,
+        -20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        88,
+        -16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        88,
+        -16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        88,
+        -16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        96,
+        -16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        96,
+        -18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        96,
+        -20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        96,
+        -16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        96,
+        -16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        96,
+        -16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        64,
+        16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        64,
+        18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        64,
+        20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        64,
+        16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        64,
+        16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        64,
+        16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        72,
+        16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        72,
+        18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        72,
+        20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        72,
+        16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        72,
+        16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        72,
+        16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        80,
+        16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        80,
+        18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        80,
+        20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        80,
+        16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        80,
+        16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        80,
+        16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        88,
+        16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        88,
+        18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        88,
+        20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        88,
+        16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        88,
+        16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        88,
+        16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        96,
+        16.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        96,
+        18.5,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "tower",
+      "center": [
+        96,
+        20,
+        50.4
+      ],
+      "dims": [
+        7,
+        6,
+        10
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        96,
+        16.5,
+        56.8
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        96,
+        16.5,
+        57.4
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    },
+    {
+      "name": "keeper",
+      "center": [
+        96,
+        16.5,
+        58
+      ],
+      "dims": [
+        7,
+        12,
+        1.8
+      ],
+      "stock": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pack": {
+        "pairs": 0,
+        "parts": []
+      },
+      "pcm": {
+        "pairs": 0,
+        "parts": []
+      },
+      "reg": {
+        "pairs": 0,
+        "parts": []
+      }
+    }
+  ],
+  "note": "Independent geometric clear components; union and fastening remain to check. No battery pressure or electrical mount approved."
+}

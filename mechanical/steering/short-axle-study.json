@@ -1,0 +1,549 @@
+{
+  "scope": "Numerical shape study: original 2L reference cross-section with axial dimension scaled to test shortened shaft envelope and same left face. Not actual cut-shaft geometry or a qualified coupling assembly. Actual servo horn, hub screw and snap/rack engagement still unverified. Stock axle 0104 and beam 0100 mating contacts excluded; all other parts checked.",
+  "rows": [
+    {
+      "shaft_length_mm": 16,
+      "nominal_left_end": 11.065,
+      "nominal_right_end": 27.064999999999998,
+      "nominal_gap_to_servo_tip_x26": -1.0649999999999977,
+      "rotation_trials": 25,
+      "unwanted_stock_angles": 0,
+      "servo_interference_angles": 25,
+      "detail": [
+        {
+          "angle": -60,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        },
+        {
+          "angle": -55,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        },
+        {
+          "angle": -50,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        },
+        {
+          "angle": -45,
+          "unwanted_stock": [],
+          "servo_crossings": 134
+        },
+        {
+          "angle": -40,
+          "unwanted_stock": [],
+          "servo_crossings": 134
+        },
+        {
+          "angle": -35,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        },
+        {
+          "angle": -30,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        },
+        {
+          "angle": -25,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        },
+        {
+          "angle": -20,
+          "unwanted_stock": [],
+          "servo_crossings": 140
+        },
+        {
+          "angle": -15,
+          "unwanted_stock": [],
+          "servo_crossings": 140
+        },
+        {
+          "angle": -10,
+          "unwanted_stock": [],
+          "servo_crossings": 140
+        },
+        {
+          "angle": -5,
+          "unwanted_stock": [],
+          "servo_crossings": 140
+        },
+        {
+          "angle": 0,
+          "unwanted_stock": [],
+          "servo_crossings": 132
+        },
+        {
+          "angle": 5,
+          "unwanted_stock": [],
+          "servo_crossings": 132
+        },
+        {
+          "angle": 10,
+          "unwanted_stock": [],
+          "servo_crossings": 140
+        },
+        {
+          "angle": 15,
+          "unwanted_stock": [],
+          "servo_crossings": 140
+        },
+        {
+          "angle": 20,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        },
+        {
+          "angle": 25,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        },
+        {
+          "angle": 30,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        },
+        {
+          "angle": 35,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        },
+        {
+          "angle": 40,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        },
+        {
+          "angle": 45,
+          "unwanted_stock": [],
+          "servo_crossings": 134
+        },
+        {
+          "angle": 50,
+          "unwanted_stock": [],
+          "servo_crossings": 134
+        },
+        {
+          "angle": 55,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        },
+        {
+          "angle": 60,
+          "unwanted_stock": [],
+          "servo_crossings": 142
+        }
+      ]
+    },
+    {
+      "shaft_length_mm": 14,
+      "nominal_left_end": 11.065,
+      "nominal_right_end": 25.064999999999998,
+      "nominal_gap_to_servo_tip_x26": 0.9350000000000023,
+      "rotation_trials": 25,
+      "unwanted_stock_angles": 0,
+      "servo_interference_angles": 0,
+      "detail": [
+        {
+          "angle": -60,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -55,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -50,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -45,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -40,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -35,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -30,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -25,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -20,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -15,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -10,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -5,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 0,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 5,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 10,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 15,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 20,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 25,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 30,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 35,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 40,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 45,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 50,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 55,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 60,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        }
+      ]
+    },
+    {
+      "shaft_length_mm": 13,
+      "nominal_left_end": 11.065,
+      "nominal_right_end": 24.064999999999998,
+      "nominal_gap_to_servo_tip_x26": 1.9350000000000023,
+      "rotation_trials": 25,
+      "unwanted_stock_angles": 0,
+      "servo_interference_angles": 0,
+      "detail": [
+        {
+          "angle": -60,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -55,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -50,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -45,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -40,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -35,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -30,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -25,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -20,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -15,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -10,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -5,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 0,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 5,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 10,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 15,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 20,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 25,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 30,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 35,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 40,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 45,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 50,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 55,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 60,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        }
+      ]
+    },
+    {
+      "shaft_length_mm": 12,
+      "nominal_left_end": 11.065,
+      "nominal_right_end": 23.064999999999998,
+      "nominal_gap_to_servo_tip_x26": 2.9350000000000023,
+      "rotation_trials": 25,
+      "unwanted_stock_angles": 0,
+      "servo_interference_angles": 0,
+      "detail": [
+        {
+          "angle": -60,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -55,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -50,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -45,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -40,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -35,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -30,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -25,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -20,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -15,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -10,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": -5,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 0,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 5,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 10,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 15,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 20,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 25,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 30,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 35,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 40,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 45,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 50,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 55,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        },
+        {
+          "angle": 60,
+          "unwanted_stock": [],
+          "servo_crossings": 0
+        }
+      ]
+    }
+  ]
+}

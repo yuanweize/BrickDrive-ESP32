@@ -1,0 +1,134 @@
+{
+  "scope": "Full expanded angular envelope at candidate face shift; shaft/socket real depth and wire bend must be checked.",
+  "rows": [
+    {
+      "shift_positive_x_mm": 0,
+      "stock": [
+        0,
+        []
+      ],
+      "cradle": [
+        0,
+        []
+      ],
+      "joiner_gap_mm": 10,
+      "nominal_3L_insertion_each_mm": 7.0,
+      "rear_face_to_beam_gap_mm": 5.5
+    },
+    {
+      "shift_positive_x_mm": 0.5,
+      "stock": [
+        0,
+        []
+      ],
+      "cradle": [
+        0,
+        []
+      ],
+      "joiner_gap_mm": 9.5,
+      "nominal_3L_insertion_each_mm": 7.25,
+      "rear_face_to_beam_gap_mm": 6.0
+    },
+    {
+      "shift_positive_x_mm": 1,
+      "stock": [
+        0,
+        []
+      ],
+      "cradle": [
+        0,
+        []
+      ],
+      "joiner_gap_mm": 9,
+      "nominal_3L_insertion_each_mm": 7.5,
+      "rear_face_to_beam_gap_mm": 6.5
+    },
+    {
+      "shift_positive_x_mm": 1.5,
+      "stock": [
+        0,
+        []
+      ],
+      "cradle": [
+        0,
+        []
+      ],
+      "joiner_gap_mm": 8.5,
+      "nominal_3L_insertion_each_mm": 7.75,
+      "rear_face_to_beam_gap_mm": 7.0
+    },
+    {
+      "shift_positive_x_mm": 2,
+      "stock": [
+        178,
+        [
+          "0140 2391.dat"
+        ]
+      ],
+      "cradle": [
+        0,
+        []
+      ],
+      "joiner_gap_mm": 8,
+      "nominal_3L_insertion_each_mm": 8.0,
+      "rear_face_to_beam_gap_mm": 7.5
+    },
+    {
+      "shift_positive_x_mm": 2.5,
+      "stock": [
+        290,
+        [
+          "0140 2391.dat",
+          "0145 32523.dat"
+        ]
+      ],
+      "cradle": [
+        0,
+        []
+      ],
+      "joiner_gap_mm": 7.5,
+      "nominal_3L_insertion_each_mm": 8.25,
+      "rear_face_to_beam_gap_mm": 8.0
+    },
+    {
+      "shift_positive_x_mm": 3,
+      "stock": [
+        440,
+        [
+          "0140 2391.dat",
+          "0143 2780.dat",
+          "0144 2780.dat",
+          "0145 32523.dat",
+          "0146 2780.dat"
+        ]
+      ],
+      "cradle": [
+        0,
+        []
+      ],
+      "joiner_gap_mm": 7,
+      "nominal_3L_insertion_each_mm": 8.5,
+      "rear_face_to_beam_gap_mm": 8.5
+    },
+    {
+      "shift_positive_x_mm": 4,
+      "stock": [
+        1111,
+        [
+          "0140 2391.dat",
+          "0143 2780.dat",
+          "0144 2780.dat",
+          "0145 32523.dat",
+          "0146 2780.dat"
+        ]
+      ],
+      "cradle": [
+        0,
+        []
+      ],
+      "joiner_gap_mm": 6,
+      "nominal_3L_insertion_each_mm": 9.0,
+      "rear_face_to_beam_gap_mm": 9.5
+    }
+  ]
+}

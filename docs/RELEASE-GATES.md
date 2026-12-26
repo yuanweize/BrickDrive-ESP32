@@ -8,7 +8,7 @@ This project has one intended base architecture, not two sequential purchases. A
 | Firmware native tests | C++ safety and pin assignment regressions, local HTTP simulator and browser checks | PASS: native, HTTP and actual portrait/landscape browser tests |
 | ESP32-S3 build | Pinned target compile; recorded toolchain/framework versions and binary hash | BLOCKED: official PlatformIO dependency download timeout |
 | Component exactness | Exact seller SKU, board schematic, motor rated/loaded current, servo horn, camera and connector dimensions | HOLD |
-| Mechanical fit | Verified placement and orientation for all parts, mounting and drivetrain mesh, cable clearance, steering sweep | PARTIAL: strengthened V3 actual exported cradle, four pins and strap loop static checks; battery and original-steering input pose candidates; seven groups and 21 pairwise static crossings clear; actual mounts, protection, full sweep and simultaneous harness HOLD |
+| Mechanical fit | Verified placement and orientation for all parts, mounting and drivetrain mesh, cable clearance, steering sweep | PARTIAL: V4 angular-shell cradle, internal steering arch and battery cage exact exported meshes pass stock checks; shortened-shaft envelope sweep clears, but actual horn coupling, fastener/retention, protected pack and final cable bend/storage are HOLD |
 | Physical commissioning | Supply rails, ADC, cutoff, driver fault, safe reversal, stopped/timeout behavior, temperature, actual FPV | HOLD |
 | Arm expansion | Reach, loop safety, mount stability, actual payload, independent supply and arm firmware | Optional / HOLD |
 
@@ -26,3 +26,5 @@ The [matched paid BricksRC digital instructions](https://bricksrc.com/products/i
 - When a failed check is corrected, rerun it against the exact release/installed revision. Mark no hosted CI, physical test or binary as passed merely because host simulation passed.
 
 中文：此次如发布仅限公开源码预发布（含模拟器和工程图），不得称为已打样量产、装车成功或电路实测。所有电机、舵机、摄像头、电池、驱动板和线束都须在真实尺寸及实际型号下完成干涉、供电、故障保护验证。机械臂须验证地面抓取、力矩、重心、卡滞和失联保护；其设计与基础车分开。
+
+CI retry: [public standard workflow](https://github.com/yuanweize/BrickDrive-ESP32/actions/runs/51991616696) completed both jobs as failure before any step was listed; no job log was available. Local vendor toolchain/registry download timeout persists. This is not proof of a firmware source compilation failure, and no binary is available.

@@ -1,0 +1,151 @@
+{
+  "stock_crossings": [
+    0,
+    []
+  ],
+  "cradle_expanded_motor_crossings": [
+    0,
+    []
+  ],
+  "expanded_motor_stock_crossings": [
+    0,
+    []
+  ],
+  "pins": [
+    {
+      "name": "front_L",
+      "center_mm": [
+        -88.935,
+        -21.3,
+        13.8
+      ],
+      "stock": [
+        765,
+        [
+          "0121 39794.dat"
+        ]
+      ],
+      "expanded_motor": [
+        0,
+        []
+      ],
+      "cradle": [
+        354,
+        [
+          "motor-cradle-v4-mm"
+        ]
+      ],
+      "unwanted_stock": []
+    },
+    {
+      "name": "front_R",
+      "center_mm": [
+        -88.935,
+        21.3,
+        13.8
+      ],
+      "stock": [
+        766,
+        [
+          "0121 39794.dat"
+        ]
+      ],
+      "expanded_motor": [
+        0,
+        []
+      ],
+      "cradle": [
+        356,
+        [
+          "motor-cradle-v4-mm"
+        ]
+      ],
+      "unwanted_stock": []
+    },
+    {
+      "name": "vertical1",
+      "center_mm": [
+        -80.935,
+        -24,
+        16
+      ],
+      "stock": [
+        749,
+        [
+          "0121 39794.dat"
+        ]
+      ],
+      "expanded_motor": [
+        0,
+        []
+      ],
+      "cradle": [
+        24,
+        [
+          "motor-cradle-v4-mm"
+        ]
+      ],
+      "unwanted_stock": []
+    },
+    {
+      "name": "vertical2",
+      "center_mm": [
+        -64.935,
+        -24,
+        16
+      ],
+      "stock": [
+        750,
+        [
+          "0121 39794.dat"
+        ]
+      ],
+      "expanded_motor": [
+        0,
+        []
+      ],
+      "cradle": [
+        24,
+        [
+          "motor-cradle-v4-mm"
+        ]
+      ],
+      "unwanted_stock": []
+    }
+  ],
+  "strap_paths": [
+    {
+      "x_mm": -76.935,
+      "stock": [
+        0,
+        []
+      ],
+      "expanded_motor": [
+        0,
+        []
+      ],
+      "cradle": [
+        0,
+        []
+      ],
+      "lowest_z_mm": 5.199999999999999
+    },
+    {
+      "x_mm": -52.935,
+      "stock": [
+        0,
+        []
+      ],
+      "expanded_motor": [
+        0,
+        []
+      ],
+      "cradle": [
+        0,
+        []
+      ],
+      "lowest_z_mm": 5.199999999999999
+    }
+  ],
+  "scope": "Same old stock baseline with additional removable decoration omissions; quantified nominal worst-envelope only, not exact vendor shell. Static surface intersection, not physical clamp strength, insertion, wheel/suspension motion, actual ground clearance or tolerance guarantee."
+}

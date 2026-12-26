@@ -10,15 +10,21 @@
 
 ## Mechanical assembly & modular wiring
 
-![Reinforced V3 motor cradle with actual LDraw M-motor reference](docs/media/README-v3-motor-mount.webp)
+![V4 motor cradle with photo-derived CaDA JV5030 reference](docs/media/motor-v4-assembly.webp)
 
-![V3 original cradle exploded view](docs/media/README-v3-motor-exploded.webp)
+![V4 original cradle exploded view](docs/media/motor-v4-exploded.webp)
 
-The stock motor-format reference is actual LDraw 58120 geometry; the CaDA candidate clone still requires dimensional confirmation. [Printable V3 CAD/STL, mesh evidence and mounting coordinates](mechanical/motor/README.md) · [LDraw attribution](docs/media/LDRAW-58120-ATTRIBUTION.md).
+The current images use the independent photo-derived CaDA JV5030 exterior with the exact original V4 cradle, not the earlier rounded LDraw proxy. [Printable V4 CAD and tolerance evidence](mechanical/motor/v4/README.md) · [Internal steering mount](mechanical/steering/README.md). Historical LDraw reference attribution remains [available](docs/media/LDRAW-58120-ATTRIBUTION.md).
 
 ![Modular bench harness assembly illustration](docs/media/README-bench-harness.webp)
 
 ![Original dimensioned printable electronics fit coupons](docs/media/README-electronics-fit-coupons.webp)
+
+![Photo-derived independently modeled components at relative scale](docs/media/component-library.webp)
+
+<p align="center"><img src="docs/media/servo-detail.webp" width="48%" alt="EMAX servo detail"><img src="docs/media/camera-detail.webp" width="48%" alt="Freenove camera board detail"></p>
+
+[Editable component models and sources](mechanical/components/README.md).
 
 [Harness, connectors and soldering](hardware/HARNESS.md) · [Original holders and 3D wiring models](mechanical/electronics/README.md) · [Fit calibration and print check](mechanical/print/README.md). These are engineering assemblies and reference renders, not photographs of a completed physical retrofit.
 
@@ -33,7 +39,7 @@ The stock rear differential, longitudinal drive and original front steering are 
 | Feature | Design |
 |---|---|
 | Drive | Compact high-speed M Pro format (JV5030 candidate), DRV8874 regulated bridge; purchase pending fit |
-| Steering | EMAX ES08MD II metal-gear digital RC servo with continuous commanded angles |
+| Steering | Internal EMAX ES08MD II digital RC servo; original lower rack preserved; horn coupling pending |
 | Controller | Freenove ESP32-S3 WROOM camera N8R8/N16R8 + OV2640 |
 | FPV | Local JPEG camera preview, separate low-priority capture service |
 | Power | Protected 2S battery, physical switch/fuse, 5V 3A UBEC |
@@ -69,7 +75,7 @@ Use the exact module variants and follow the [wiring](hardware/WIRING.md) and [c
 - [Strap tray STL](mechanical/cad/strap-tray-mm.stl), [servo fit coupon STL](mechanical/cad/servo-fit-coupon-mm.stl), [parametric generator](mechanical/cad/generate.py), [geometry report](mechanical/cad/geometry-report.json)
 - [Mechanical measurements & install](mechanical/docs/MECHANICAL.md), [procurement table](hardware/BOM.csv), [protocol and software](docs/SOFTWARE.md)
 
-The included original CAD is only an independent component packaging study; it is not the 42204 car. Private import resolved 810 part placements and a 160 mm wheelbase. True mesh checks rejected a drop-in Buggy motor; the compact M-format front driveline candidate has zero stock surface crossings after the identified fake-engine group is omitted in CAD. V3 actual exported cradle, four anchor probes and two strap paths pass static checks; complete physical retention, steering, battery protection and harness remain held. Use the linked Studio assembly for detailed set geometry. See [model reference and procurement review](docs/MODEL-REFERENCE.md). The old seven-part Buggy list is historical, not the current shopping list. The candidate direct 3L shaft and cradle must be verified before buying.
+The included original CAD is only an independent component packaging study; it is not the 42204 car. Private import resolved 810 part placements and a 160 mm wheelbase. True mesh checks rejected a drop-in Buggy motor; the compact M-format front driveline candidate has zero stock surface crossings after the identified fake-engine group is omitted in CAD. V4 expanded angular-motor cradle, four anchor probes and two strap paths pass static checks. Horizontal servo between the seats preserves the lower steering chain and removes roof protrusion. Actual horn coupling, connector clearance, battery protection and retention remain gated. Use the linked Studio assembly for detailed set geometry. See [model reference and procurement review](docs/MODEL-REFERENCE.md). The old seven-part Buggy list is historical, not the current shopping list. The candidate direct 3L shaft and cradle must be verified before buying.
 
 ## Verification
 
@@ -81,4 +87,4 @@ Native safety and pin checks, loopback HTTP integration, JavaScript syntax, actu
 
 Independent hobby engineering, not affiliated with LEGO, Toyota, BricksRC, BuWizz, Espressif or Texas Instruments. Original independently authored source, models and docs are [MIT licensed](LICENSE). LDraw reference render attributions and third-party rights are separate. Third-party dependencies retain their own licenses. Sources in [mechanical guide](mechanical/docs/MECHANICAL.md) and [hardware guide](hardware/WIRING.md). No proprietary CAD, paid instructions or product photographs redistributed.
 
-Current printable motor mount: [V3 original CAD and STL](mechanical/motor/README.md).
+Current printable drive mount: [V4 original CAD and STL](mechanical/motor/v4/README.md) · [Steering arch](mechanical/steering/README.md) · [Battery cage](mechanical/battery/README.md).

@@ -1,0 +1,352 @@
+{
+  "scope": "Rear-face photo-estimated motor exit and V4 with conservative expanded body, radius 2mm equivalent cable core bundle followed by route separation; exact ports, extra 250mm cable storage, containment, retention and dynamic clearance unresolved",
+  "stock_parts": 771,
+  "results": [
+    {
+      "name": "motor_to_driver",
+      "requested_nominal_exits_mm": [
+        [
+          -91.6,
+          0,
+          21.8
+        ],
+        [
+          5,
+          -10,
+          58
+        ]
+      ],
+      "wire_bundle_radius_mm": 2.0,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; nominal PCM endpoints are alternative hypothetical ends, not identified pads; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "HOLD no tested route"
+    },
+    {
+      "name": "logic",
+      "requested_nominal_exits_mm": [
+        [
+          -23,
+          -21,
+          75
+        ],
+        [
+          14,
+          -10,
+          59
+        ]
+      ],
+      "wire_bundle_radius_mm": 2.2,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; nominal PCM endpoints are alternative hypothetical ends, not identified pads; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "SAMPLED_CLEAR_CENTERLINE",
+      "shifted_grid_exits_mm": [
+        [
+          -22.0,
+          -22.0,
+          76.0
+        ],
+        [
+          14.0,
+          -10.0,
+          58.0
+        ]
+      ],
+      "nominal_exit_displacement_mm": [
+        1.7320508075688772,
+        1.0
+      ],
+      "path_mm": [
+        [
+          -22.0,
+          -22.0,
+          76.0
+        ],
+        [
+          -13.0,
+          -16.0,
+          67.0
+        ],
+        [
+          14.0,
+          -10.0,
+          58.0
+        ]
+      ],
+      "length_mm": 43.2,
+      "exit_connection_clear": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "5v",
+      "requested_nominal_exits_mm": [
+        [
+          70,
+          11,
+          65
+        ],
+        [
+          -23,
+          23,
+          75
+        ]
+      ],
+      "wire_bundle_radius_mm": 1.5,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; nominal PCM endpoints are alternative hypothetical ends, not identified pads; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "SAMPLED_CLEAR_CENTERLINE",
+      "shifted_grid_exits_mm": [
+        [
+          71.0,
+          11.0,
+          64.0
+        ],
+        [
+          -22.0,
+          23.0,
+          76.0
+        ]
+      ],
+      "nominal_exit_displacement_mm": [
+        1.4142135623730951,
+        1.4142135623730951
+      ],
+      "path_mm": [
+        [
+          71.0,
+          11.0,
+          64.0
+        ],
+        [
+          -13.0,
+          14.0,
+          67.0
+        ],
+        [
+          -22.0,
+          23.0,
+          76.0
+        ]
+      ],
+      "length_mm": 99.7,
+      "exit_connection_clear": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "common_ground",
+      "requested_nominal_exits_mm": [
+        [
+          10,
+          12,
+          59
+        ],
+        [
+          70,
+          11,
+          65
+        ]
+      ],
+      "wire_bundle_radius_mm": 1.2,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; nominal PCM endpoints are alternative hypothetical ends, not identified pads; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "SAMPLED_CLEAR_CENTERLINE",
+      "shifted_grid_exits_mm": [
+        [
+          11.0,
+          11.0,
+          58.0
+        ],
+        [
+          71.0,
+          11.0,
+          64.0
+        ]
+      ],
+      "nominal_exit_displacement_mm": [
+        1.7320508075688772,
+        1.4142135623730951
+      ],
+      "path_mm": [
+        [
+          11.0,
+          11.0,
+          58.0
+        ],
+        [
+          71.0,
+          11.0,
+          64.0
+        ]
+      ],
+      "length_mm": 60.3,
+      "exit_connection_clear": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "battery_to_pcm",
+      "requested_nominal_exits_mm": [
+        [
+          119,
+          0,
+          49
+        ],
+        [
+          101,
+          -1,
+          58
+        ]
+      ],
+      "wire_bundle_radius_mm": 1.8,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; nominal PCM endpoints are alternative hypothetical ends, not identified pads; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "SAMPLED_CLEAR_CENTERLINE",
+      "shifted_grid_exits_mm": [
+        [
+          119.0,
+          -1.0,
+          49.0
+        ],
+        [
+          101.0,
+          -1.0,
+          58.0
+        ]
+      ],
+      "nominal_exit_displacement_mm": [
+        1.0,
+        0.0
+      ],
+      "path_mm": [
+        [
+          119.0,
+          -1.0,
+          49.0
+        ],
+        [
+          101.0,
+          -1.0,
+          58.0
+        ]
+      ],
+      "length_mm": 20.1,
+      "exit_connection_clear": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "pcm_to_distribution",
+      "requested_nominal_exits_mm": [
+        [
+          57,
+          -1,
+          58
+        ],
+        [
+          90,
+          13,
+          65
+        ]
+      ],
+      "wire_bundle_radius_mm": 1.8,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; nominal PCM endpoints are alternative hypothetical ends, not identified pads; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "SAMPLED_CLEAR_CENTERLINE",
+      "shifted_grid_exits_mm": [
+        [
+          56.0,
+          -1.0,
+          58.0
+        ],
+        [
+          89.0,
+          14.0,
+          64.0
+        ]
+      ],
+      "nominal_exit_displacement_mm": [
+        1.0,
+        1.7320508075688772
+      ],
+      "path_mm": [
+        [
+          56.0,
+          -1.0,
+          58.0
+        ],
+        [
+          89.0,
+          14.0,
+          64.0
+        ]
+      ],
+      "length_mm": 36.7,
+      "exit_connection_clear": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "servo_signal",
+      "requested_nominal_exits_mm": [
+        [
+          37.9,
+          12,
+          39
+        ],
+        [
+          -23,
+          10,
+          75
+        ]
+      ],
+      "wire_bundle_radius_mm": 1.2,
+      "grid_mm": 3,
+      "note": "Open mesh surface-distance screening; nominal PCM endpoints are alternative hypothetical ends, not identified pads; no closed solid/dynamic containment or exact port/mount verification",
+      "status": "SAMPLED_CLEAR_CENTERLINE",
+      "shifted_grid_exits_mm": [
+        [
+          38.0,
+          11.0,
+          40.0
+        ],
+        [
+          -22.0,
+          11.0,
+          76.0
+        ]
+      ],
+      "nominal_exit_displacement_mm": [
+        1.4177446878757827,
+        1.7320508075688772
+      ],
+      "path_mm": [
+        [
+          38.0,
+          11.0,
+          40.0
+        ],
+        [
+          -1.0,
+          8.0,
+          55.0
+        ],
+        [
+          -22.0,
+          11.0,
+          76.0
+        ]
+      ],
+      "length_mm": 71.7,
+      "exit_connection_clear": [
+        true,
+        true
+      ]
+    }
+  ]
+}

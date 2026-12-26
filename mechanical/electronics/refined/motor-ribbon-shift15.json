@@ -1,0 +1,153 @@
+{
+  "scope": "estimated 7\u00d72.5mm full ribbon surface sweep at +1.5mm motor alternative along thin-core candidate. Sharp polyline, no actual bend radius, variable-roll, connector storage or physical test. Reroute required if all fixed angles cross.",
+  "candidate_points_mm": [
+    [
+      -89.435,
+      0.0,
+      21.8
+    ],
+    [
+      -90.5,
+      0.0,
+      22.0
+    ],
+    [
+      -88.5,
+      -2.0,
+      26.0
+    ],
+    [
+      -88.5,
+      -2.0,
+      36.0
+    ],
+    [
+      -12.0,
+      -4.0,
+      48.0
+    ],
+    [
+      4.0,
+      -10.0,
+      58.0
+    ],
+    [
+      5,
+      -10,
+      58
+    ]
+  ],
+  "roll_sweep": [
+    {
+      "roll_deg": 0,
+      "stock_and_v4_surface_crossing_pairs": 0,
+      "intersecting_stock_parts": [],
+      "expanded_motor_crossing_pairs": 0
+    },
+    {
+      "roll_deg": 15,
+      "stock_and_v4_surface_crossing_pairs": 0,
+      "intersecting_stock_parts": [],
+      "expanded_motor_crossing_pairs": 8
+    },
+    {
+      "roll_deg": 30,
+      "stock_and_v4_surface_crossing_pairs": 48,
+      "intersecting_stock_parts": [
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 120
+    },
+    {
+      "roll_deg": 45,
+      "stock_and_v4_surface_crossing_pairs": 82,
+      "intersecting_stock_parts": [
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 152
+    },
+    {
+      "roll_deg": 60,
+      "stock_and_v4_surface_crossing_pairs": 100,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 184
+    },
+    {
+      "roll_deg": 75,
+      "stock_and_v4_surface_crossing_pairs": 113,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 200
+    },
+    {
+      "roll_deg": 90,
+      "stock_and_v4_surface_crossing_pairs": 187,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0146 2780.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 188
+    },
+    {
+      "roll_deg": 105,
+      "stock_and_v4_surface_crossing_pairs": 247,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0146 2780.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 198
+    },
+    {
+      "roll_deg": 120,
+      "stock_and_v4_surface_crossing_pairs": 210,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0146 2780.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 192
+    },
+    {
+      "roll_deg": 135,
+      "stock_and_v4_surface_crossing_pairs": 209,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0146 2780.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 170
+    },
+    {
+      "roll_deg": 150,
+      "stock_and_v4_surface_crossing_pairs": 81,
+      "intersecting_stock_parts": [
+        "0134 2391.dat",
+        "0146 2780.dat",
+        "0774 4477.dat",
+        "0776 4162.dat"
+      ],
+      "expanded_motor_crossing_pairs": 128
+    },
+    {
+      "roll_deg": 165,
+      "stock_and_v4_surface_crossing_pairs": 0,
+      "intersecting_stock_parts": [],
+      "expanded_motor_crossing_pairs": 4
+    }
+  ]
+}

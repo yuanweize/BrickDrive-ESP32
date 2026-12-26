@@ -1,0 +1,195 @@
+{
+  "sample_step_mm": 0.25,
+  "scope": "Sampled straight centerline segments only; shared ground junction needs retention and insulation; no known connector/physical installation proof",
+  "checks": [
+    {
+      "routes": [
+        "motor_to_driver",
+        "logic"
+      ],
+      "sampled_distance_mm": 5.653,
+      "target_mm": 4.5,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "motor_to_driver",
+        "5v"
+      ],
+      "sampled_distance_mm": 24.781,
+      "target_mm": 3.8,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "motor_to_driver",
+        "common_ground"
+      ],
+      "sampled_distance_mm": 21.84,
+      "target_mm": 3.5,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "motor_to_driver",
+        "battery_to_pcm"
+      ],
+      "sampled_distance_mm": 96.421,
+      "target_mm": 4.1,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "motor_to_driver",
+        "pcm_to_distribution"
+      ],
+      "sampled_distance_mm": 51.788,
+      "target_mm": 4.1,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "motor_to_driver",
+        "servo_signal"
+      ],
+      "sampled_distance_mm": 16.936,
+      "target_mm": 3.5,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "logic",
+        "5v"
+      ],
+      "sampled_distance_mm": 24.372,
+      "target_mm": 4.2,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "logic",
+        "common_ground"
+      ],
+      "sampled_distance_mm": 21.002,
+      "target_mm": 3.9,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "logic",
+        "battery_to_pcm"
+      ],
+      "sampled_distance_mm": 87.464,
+      "target_mm": 4.5,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "logic",
+        "pcm_to_distribution"
+      ],
+      "sampled_distance_mm": 42.953,
+      "target_mm": 4.5,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "logic",
+        "servo_signal"
+      ],
+      "sampled_distance_mm": 20.577,
+      "target_mm": 3.9,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "5v",
+        "common_ground"
+      ],
+      "sampled_distance_mm": 0.0,
+      "target_mm": 3.2,
+      "status": "SHARED_JUNCTION_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "routes": [
+        "5v",
+        "battery_to_pcm"
+      ],
+      "sampled_distance_mm": 32.863,
+      "target_mm": 3.8,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "5v",
+        "pcm_to_distribution"
+      ],
+      "sampled_distance_mm": 5.527,
+      "target_mm": 3.8,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "5v",
+        "servo_signal"
+      ],
+      "sampled_distance_mm": 4.265,
+      "target_mm": 3.2,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "common_ground",
+        "battery_to_pcm"
+      ],
+      "sampled_distance_mm": 32.863,
+      "target_mm": 3.5,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "common_ground",
+        "pcm_to_distribution"
+      ],
+      "sampled_distance_mm": 5.527,
+      "target_mm": 3.5,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "common_ground",
+        "servo_signal"
+      ],
+      "sampled_distance_mm": 7.461,
+      "target_mm": 2.9,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "battery_to_pcm",
+        "pcm_to_distribution"
+      ],
+      "sampled_distance_mm": 20.125,
+      "target_mm": 4.1,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "battery_to_pcm",
+        "servo_signal"
+      ],
+      "sampled_distance_mm": 66.611,
+      "target_mm": 3.5,
+      "status": "SAMPLED_SEPARATED"
+    },
+    {
+      "routes": [
+        "pcm_to_distribution",
+        "servo_signal"
+      ],
+      "sampled_distance_mm": 28.142,
+      "target_mm": 3.5,
+      "status": "SAMPLED_SEPARATED"
+    }
+  ]
+}
