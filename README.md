@@ -6,7 +6,7 @@
 
 ![MIT](https://img.shields.io/badge/license-MIT-36a269) ![ESP32-S3](https://img.shields.io/badge/MCU-ESP32--S3-orange) ![FPV](https://img.shields.io/badge/FPV-local%20Wi--Fi-2d97bc)
 
-<p align="center"><img src="mechanical/media/exploded-preview.webp" width="880" alt="Independently authored exploded packaging concept, not original vehicle CAD"></p>
+**Exact set reference:** [42204 Studio model (download)](https://mocs.app/set/42204-fast-and-furious-toyota-supra-mk4) · [Interactive 3D assembly](https://brickreseller.com/sets/42204/3d). The set geometry is a separate third-party reference, not bundled or covered by our MIT license.
 
 ## Single selected configuration
 
@@ -47,7 +47,7 @@ Use the exact module variants and follow the [wiring](hardware/WIRING.md) and [c
 - [Strap tray STL](mechanical/cad/strap-tray-mm.stl), [servo fit coupon STL](mechanical/cad/servo-fit-coupon-mm.stl), [parametric generator](mechanical/cad/generate.py), [geometry report](mechanical/cad/geometry-report.json)
 - [Mechanical measurements & install](mechanical/docs/MECHANICAL.md), [procurement table](hardware/BOM.csv), [protocol and software](docs/SOFTWARE.md)
 
-CAD is an independent packaging study based on published external dimensions, not an exact scan. Seven additional Technic parts follow the public single-Buggy route; the independent RC servo mount and linkage require measuring actual geometry.
+The included original CAD is only an independent component packaging study; it is not the 42204 car. Use the linked Studio assembly for detailed set geometry. See [model reference and procurement review](docs/MODEL-REFERENCE.md). Seven additional Technic parts follow the public single-Buggy route; the independent RC servo mount and linkage require measuring actual geometry.
 
 ## Verification
 

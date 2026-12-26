@@ -79,3 +79,5 @@ All included geometry is independently generated; no third-party mesh, official 
 ### Private reference-model leads (not redistribution licenses)
 
 The public index at <https://mocs.app/sets> lists set 42204 with an IO-file entry. This study does not copy or redistribute it: licensing of the assembled file was not established. A lawful privately obtained Studio file or your own measured rebuild can be imported into Blender locally to replace this reference envelope; the public repository should retain only original adapter geometry unless the assembled model's license explicitly permits republication. The official LEGO build guide remains the primary source for identifying the original assemblies.
+
+Exact 42204 Studio reference: https://mocs.app/set/42204-fast-and-furious-toyota-supra-mk4 — source and checks: [model reference](../../docs/MODEL-REFERENCE.md).

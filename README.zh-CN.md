@@ -6,7 +6,7 @@
 
 ![MIT](https://img.shields.io/badge/license-MIT-36a269) ![ESP32-S3](https://img.shields.io/badge/MCU-ESP32--S3-orange) ![FPV](https://img.shields.io/badge/FPV-local%20Wi--Fi-2d97bc)
 
-<p align="center"><img src="mechanical/media/exploded-preview.webp" width="880" alt="自主设计的装配包络爆炸图，非原车精确 CAD"></p>
+**原车型参考：** [42204 Studio 完整模型下载](https://mocs.app/set/42204-fast-and-furious-toyota-supra-mk4) · [在线交互式三维装配](https://brickreseller.com/sets/42204/3d)。车型几何为独立第三方资料，不包含在本仓库 MIT 授权中。
 
 ## 唯一选定方案
 
@@ -47,7 +47,7 @@ pio run -d firmware
 - [束带托架](mechanical/cad/strap-tray-mm.stl)、[舵机试装板](mechanical/cad/servo-fit-coupon-mm.stl)、[参数化生成器](mechanical/cad/generate.py)
 - [七件机械零件及安装说明](mechanical/docs/MECHANICAL.zh-CN.md)、[淘宝采购参考](hardware/BOM.zh-CN.md)、[源码及协议](docs/SOFTWARE.md)
 
-三维文件依据公开外形尺寸独立建模，尚不是实车精确扫描。七件零件来自同型号公开 Buggy 改造清单；独立三线舵机需测量连杆与支架。保留原始零件，尽量不剪、不钻、不胶粘。
+本仓库内原创三维文件只是电控组件布局研究，不是 42204 原车。详细几何请使用上述 Studio 模型，参见[模型来源与采购复核](docs/MODEL-REFERENCE.md)。七件零件来自同型号公开 Buggy 改造清单；独立三线舵机需测量连杆与支架。保留原始零件，尽量不剪、不钻、不胶粘。
 
 ## 验证
 

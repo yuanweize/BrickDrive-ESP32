@@ -47,3 +47,5 @@
 - [英文机械指南及全部来源](MECHANICAL.md)。
 
 不公开用户照片、第三方付费图纸或未经授权的完整车辆 CAD。原厂说明仅提供官方链接；若想精确模型，可私下用 Studio 根据官方说明搭建或找作者授权。公开目录 <https://mocs.app/sets> 列出了 42204 的 IO 文件入口，但未确认完整模型的再分发许可，因此本项目没有下载、复制或转载它。
+
+Exact 42204 Studio reference: https://mocs.app/set/42204-fast-and-furious-toyota-supra-mk4 — source and checks: [model reference](../../docs/MODEL-REFERENCE.md).
