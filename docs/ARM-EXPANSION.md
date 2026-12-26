@@ -1,0 +1,61 @@
+# Optional light-object pickup module / 可拆卸轻物抓取扩展
+
+One controller, two mutually exclusive operating modes: **DRIVE** and **PICK**. The RC/FPV car remains the base configuration. The arm is a future detachable accessory, not a second car or an extra compulsory purchase. This document defines a reserved interface and commissioning plan; no physical gripper, feedback sensors, or arm firmware have been tested.
+
+## Mechanical concept
+
+- Use a removable 8 mm Technic-grid crossmember tied to both chassis rails, near the rear/centre wheelbase. Never mount to the cosmetic wing, roof panels or a single unsupported axle. Retain the original exterior in driving mode.
+- Four standard positional servo channels: base yaw, shoulder pitch, elbow pitch, and a two-finger gripper. Choose short 35–45 mm arm links, light plastic arms, rounded soft fingertips and mechanical travel stops. No heavy metal brackets, sharp tips or high-force end effector.
+- Preliminary payload target: lightweight toy bricks or paper objects, **10–30 g**, at roughly 60 mm horizontal reach. This is a conservative design target only. The stock car has a 160 mm CAD wheelbase and 96/104 mm rear/front track; keep the battery low and the arm stowed near the centreline.
+- Avoid significant top weight. Low-speed operation with the arm detached/stowed; pickup only while stationary. Test tipping margins in both directions using actual body, battery, arm, payload and wheel-contact positions. No carrying people, pets, hot objects, fragile objects, or liquids.
+- Example: 30 g payload at 60 mm produces 0.18 kgf·cm shoulder moment; an assumed 40 g arm at a 30 mm centre of gravity adds 0.12 kgf·cm. Actual link masses, wrist servo and friction add more. Stall torque is not usable continuous torque. Derate joints and measure temperature/current and actual payload, after fitting.
+- Mechanically constrain stow and motion so power removal does not create an uncontrolled fall, pinch or trapped object. Always handle light objects over a clear surface.
+
+## Electrical interface reservation
+
+For the currently documented Freenove ESP32-S3 WROOM camera board only, reserve an optional 6-pin logic header, separate from the existing motor/servo/camera pins. Candidate mapping:
+
+| Header | ESP32-S3 | Function |
+|---|---|---|
+| 1 | GND | Common reference |
+| 2 | 3.3V | I²C logic only, not servo power |
+| 3 | GPIO14 | SDA |
+| 4 | GPIO47 | SCL |
+| 5 | GPIO38 | Active-low output enable (OE), default HIGH via verified external pull-up |
+| 6 | Reserved / keyed | Do not connect before final mechanism review |
+
+GPIO14 and GPIO47 are available in the documented breakout, but exact board variant and pin access must be checked. GPIO38 is also connected to the microSD interface: **no SD card installed, no SD peripheral initialization**, verify board pull networks and OE state at reset. GPIO48 is intentionally avoided because the onboard RGB LED uses it. GPIO35–37 remain PSRAM, native USB19/20, UART43/44, and straps0/3/45/46 are unchanged. Existing GPIO39/40 also remain exclusively in the vehicle motor interface, with SD disabled.
+
+Use a PCA9685 breakout (3.3V VCC and 3.3V pullups, address 0x40 unless verified otherwise, 50 Hz) for four expansion servos; channels 0–3 yaw, shoulder, elbow, gripper. No board with an unavoidable OE pull-down: check cold-reset, reset, cable-unplug state before connecting the arm. Fit a separate, switched/fused 5V supply sized from **simultaneous measured servo peak currents**; a 3–5 A BEC is only an initial sizing candidate. Do not feed the servo rail from MCU 3.3V, or back-feed USB. Use a removable rated power connector, correct polarity, common ground and appropriate decoupling. A physical dead-man / cutoff is required. Existing drive + steering 5V regulator remains independent; ensure total protected pack rating covers combined loads. The accessory is not hot-pluggable.
+
+## Control state model (future implementation)
+
+The existing drive firmware is unchanged. Extending it must keep the original independent actuator watchdog and neutral explicit arming. Default arm outputs disabled, no auto motion or auto-rearm.
+
+| State | Traction | Arm |
+|---|---|---|
+| Drive mode | Only neutral-armed and dead-man-held | Mechanically stowed; accessory OE disabled |
+| Pick mode | Hardware driver nSLEEP low, commanded neutral; operator verifies stationary | Explicit arm-enable, bounded joint movement |
+| Fault, disconnect, page hidden, power loss | Disabled | Disable output and cut accessory power safely; do not assume braking/holding; passive stow/support |
+
+In the future mobile controller, keep FPV, give a separate Pick page with low-speed joint controls, bounded commands, gripper open/close, explicit arm-enable and STOP. Do not infer joint position from PWM. For repeatable closed-loop pickup, add measured joint position, object sensing/limits as a separate task; no autonomous grasping is claimed. Command timeout, stuck network, drive/arm mutual exclusion, power-start transient, loss of holding torque and trapping risks must be checked. The base firmware has no arm-control endpoint yet.
+
+## Parts for future purchase (not in base BOM)
+
+- Small positional 4.8–6V servo ×4 (e.g. TowerPro MG90S metal gear, manufacturer 13.4 g each), not continuous-rotation types. Actual torque/current and signal thresholds must be checked for every clone.
+- PCA9685 servo controller with exposed OE; 3.3V I²C bus; 50Hz servo mode.
+- Rated 5V arm BEC, fuse, removable power/logic harness and a physical cutoff.
+- Original lightweight printable links, gripper, removable chassis crossmember, screws/soft pads and passive stow/support. Do not order generic full-size 4-axis metal arm kits for a 300 mm car.
+
+The arm base, linkage and motor placement remain design studies until actual stock geometry, supports and selected motor are checked.
+
+## Sources
+- [TowerPro MG90S](https://towerpro.com.tw/product/mg90s-3/) (mass and ratings)
+- [NXP PCA9685](https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf) (output enable and bus)
+- [Adafruit PCA9685 pinouts](https://learn.adafruit.com/16-channel-pwm-servo-driver/pinouts) (logic/power separation)
+- [Freenove GPIO and camera reference](https://docs.freenove.com/projects/fnk0082/en/latest/fnk0082/codes/C/Preface.html)
+- [Actual 42204 digital geometry analysis](MODEL-REFERENCE.md)
+
+## 中文摘要
+
+只预留一套扩展接口，现有遥控车无需增加第二块主控。可拆卸机械臂推荐底座旋转、肩、肘、夹爪四个小舵机，通过 PCA9685 扩展，独立 5V 舵机供电。目标仅为抓取 10–30 克小积木等轻物，车辆停稳才允许抓取；重心、安装、夹持、供电以及失联保护需实机验证。现阶段只准备架构及预留，不购买、不默认为已实现。具体引脚见上表。

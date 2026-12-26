@@ -23,6 +23,10 @@
 
 ![Control architecture](media/control-architecture.svg)
 
+## Optional pickup expansion
+
+Reserve a detachable four-servo gripper module, with a separate power rail and stationary-only pickup mode. The same S3 controller can use a planned I²C expansion header. See [mechanical and electrical expansion plan](docs/ARM-EXPANSION.md). This is an optional future accessory, not implemented base firmware.
+
 ## Preview the actual control interface
 
 ```sh
